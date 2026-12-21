@@ -108,6 +108,7 @@
       "Philips high temperature lighting"
     ],
     "specs": {
+      "Model": "EOA-401-CMP",
       "Dimension (mm)": "1086×912×1950",
       "Gas/Volts (V)": "380",
       "Power (BTU/KW)": "37",
