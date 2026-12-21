@@ -18,62 +18,101 @@
     <meta name="twitter:title" content="Commercial Double Door Fridge B-2000 | Guangzhou Kingfood">
     <meta name="twitter:description" content="304 Stainless Steel Commercial Fridge B-2000 with energy-saving design and 3-year global warranty. Factory direct from KFcatering.">
     <meta name="twitter:image" content="https://kfcatering.com/images/og-cover.jpg">
-    <link rel="stylesheet" href="../style.css?v=20260930b">
-    <link rel="icon" type="image/x-icon" href="/favicon.ico"/>
+    <link rel="stylesheet" href="../style.css?v=20261217a">
+    <link rel="stylesheet" href="/loading.css?v=20261217a">
+    <link rel="stylesheet" href="/noir-theme.css?v=20261217b">
+    <link rel="stylesheet" href="./product_details/recommend.css?v=20261217c">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=20261217a"/>
     <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <script src="../script.js?v=20261005a" defer></script>
-    <script>/* 刷新不恢复滚动位置：加载期布局在变，恢复+锚定会把变化补偿进 scrollY */
-    history.scrollRestoration = 'manual';</script>
+    <script src="/loading.js?v=20261217a" defer></script>
+    <script src="../script.js?v=20261217a" defer></script>
+    <script>history.scrollRestoration = 'manual';</script>
 </head>
-<body>
-    <header>
-        <div class="container">
-            <a class="logo" href="../index.html"><img src="../images/logo.webp" alt="Kingfood Catering Logo" class="logo-img" width="57" height="44"><span class="logo-text">KINGFOOD<span class="logo-sub">Catering Equipment</span></span></a>
-        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-        </button>
+<body class="noir-site noir-detail">
+    <div id="global-loading" class="global-loading" aria-hidden="true">
+        <div class="loading-brand">
+            <img src="/images/logo-mark-light.svg" alt="">
+            <div class="loading-word">KINGFOOD<small>Catering Equipment</small></div>
+        </div>
+        <div class="loading-line"><i></i></div>
+    </div>
+    <noscript><style>.global-loading{display:none}</style></noscript>
 
-            <nav id="mainNav" >
+    <header class="noir-hdr">
+        <div class="container noir-hdr-inner">
+            <a class="logo noir-logo" href="../index.html">
+                <img src="/images/logo-mark-light.svg" alt="Kingfood Catering Logo" class="logo-img" width="48" height="40">
+                <span class="logo-text">KINGFOOD<span class="logo-sub">Catering Equipment</span></span>
+            </a>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            </button>
+            <nav id="mainNav">
                 <a href="../index.html">Home</a>
-                <a href="../products/index.html">Products</a>
-                <a href="../index.html#contact">Contact</a>
+                <a href="index.html" class="nav-current">Catalog</a>
+                <a href="../index.html#craft">Engineering</a>
+                <a href="../index.html#inquiry">Contact</a>
             </nav>
+            <a href="#contact" class="btn-gold noir-hdr-cta" onclick="if(window.openContactModal){openContactModal();return false;}">Request Quote</a>
         </div>
     </header>
+
+    <div class="detail-crumb-bar">
+        <div class="container">
+            <nav class="detail-crumb" aria-label="Breadcrumb">
+                <a href="../index.html">Home</a>
+                <span class="crumb-sep">/</span>
+                <a href="index.html">Catalog</a>
+                <span class="crumb-sep">/</span>
+                <a href="index.html?cat=fridge">Refrigeration Series</a>
+                <span class="crumb-sep">/</span>
+                <span class="crumb-current">Commercial Double Door Fridge B-2000</span>
+            </nav>
+        </div>
+    </div>
 
     <main class="product-detail">
         <div class="container">
             <div class="product-images">
-                <img id="productImage" src="" alt="">
+                <div class="product-image-frame">
+                    <img id="productImage" src="" alt="">
+                </div>
             </div>
             <div class="product-info">
+                <span class="detail-kicker">Refrigeration Series · Factory Direct</span>
                 <h1 id="productName"></h1>
                 <p class="subtitle" id="productSubtitle"></p>
 
-                <h2>Key Features</h2>
+                <h2 class="detail-section-title">Key Features</h2>
                 <ul id="productFeatures"></ul>
 
-                <h2>Technical Specifications</h2>
-                <table class="specs-table" id="productSpecs"></table>
+                <h2 class="detail-section-title">Technical Specifications</h2>
+                <div class="specs-card">
+                    <table class="specs-table" id="productSpecs"></table>
+                </div>
 
                 <div class="cta-section">
-                    <p>Get a <strong>factory-direct quote</strong>.</p>
-                    <a href="../index.html#contact" class="btn">Send Inquiry</a>
+                    <span class="cta-kicker">Factory Direct · Reply Within 24 Hours</span>
+                    <p>Need custom voltage (<strong>110V / 220V / 380V</strong>), bulk pricing, or door-to-door shipping?</p>
+                    <div class="cta-actions">
+                        <button type="button" class="btn-gold" onclick="if(window.openContactModal){openContactModal();}">Request Factory Quote →</button>
+                        <a href="index.html?cat=fridge" class="btn-noir-ghost">← Back to Refrigeration Series</a>
+                    </div>
                 </div>
             </div>
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <a class="logo footer-logo" href="/index.html"><img src="/images/logo-light.webp" alt="Kingfood Catering Logo" class="logo-img" width="57" height="44"><span class="logo-text">KINGFOOD<span class="logo-sub">Catering Equipment</span></span></a>
-            <p>© 2026 Guangzhou Kingfood Catering Equipment Co., Ltd.</p>
+    <footer class="site-footer noir-footer">
+        <div class="container">
+            <div class="noir-ftr-copy" style="border-top:1px solid var(--noir-line);">
+                <span>© 2026 Guangzhou Kingfood Catering Equipment Co., Ltd. All rights reserved.</span>
+                <span>Factory Direct · Commercial Kitchen Equipment</span>
+            </div>
         </div>
     </footer>
 
-    
     <script>
-        // ===== 每个商品只需修改这里的 data =====
         const productData = {
             name: "Commercial Double Door Fridge B-2000",
             subtitle: "304 Stainless Steel · Energy Saving · 3-Year Warranty",
@@ -95,13 +134,13 @@
             }
         };
 
-        // ===== 自动渲染 =====
         document.getElementById('productName').textContent = productData.name;
+        window.__kfProductContext = productData.name;
+        if (typeof window.setContactProductContext === 'function') window.setContactProductContext(productData.name);
         document.getElementById('productSubtitle').textContent = productData.subtitle;
         document.getElementById('productImage').src = productData.image;
         document.getElementById('productImage').alt = productData.name;
 
-        // 渲染 Features
         const featuresList = document.getElementById('productFeatures');
         productData.features.forEach(f => {
             const li = document.createElement('li');
@@ -109,37 +148,17 @@
             featuresList.appendChild(li);
         });
 
-        // 渲染 Specs
         const specsTable = document.getElementById('productSpecs');
         for (const [key, value] of Object.entries(productData.specs)) {
             const tr = document.createElement('tr');
             tr.innerHTML = `<td>${key}</td><td>${value}</td>`;
             specsTable.appendChild(tr);
         }
-//         document.addEventListener('DOMContentLoaded', () => {
-//     // ✅ 商品详情页不需要 renderCategories / renderProducts，直接删掉！
 
-//     const hamburger = document.getElementById('hamburger');
-//     const nav = document.getElementById('mainNav');
-
-//     if (hamburger && nav) {
-//         hamburger.addEventListener('click', (e) => {
-//             e.stopPropagation();
-//             nav.classList.toggle('show');
-//         });
-
-//         document.addEventListener('click', (e) => {
-//             if (!nav.contains(e.target) && !hamburger.contains(e.target)) {
-//                 nav.classList.remove('show');
-//             }
-//         });
-//     }
-// });
-        // 等待页面资源加载完成后触发动画
         window.addEventListener('load', () => {
             document.body.classList.add('loaded');
         });
     </script>
-    <script src="/contact-modal.js?v=20260930b" defer></script>
+    <script src="/contact-modal.js?v=20261217a" defer></script>
 </body>
 </html>

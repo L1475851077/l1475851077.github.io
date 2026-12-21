@@ -57,7 +57,14 @@ function categoryChainName(id) {
     return parent ? parent.name + ' · ' + cat.name : cat.name;
 }
 
-// ===== 渲染分类列表（两级手风琴） =====
+// 统计某分类（含子孙分类）下的商品数量
+function categoryCount(id) {
+    if (id === 'all') return PRODUCTS_DATA.length;
+    const ids = categorySubtree(id);
+    return PRODUCTS_DATA.filter(p => ids.has(p.category)).length;
+}
+
+// ===== 渲染分类列表（两级手风琴 + 型号数角标） =====
 function renderCategories() {
     const categoryList = document.getElementById('categoryList');
     if (!categoryList) return;
@@ -65,10 +72,11 @@ function renderCategories() {
     categoryList.innerHTML = parentCategories().map(cat => {
         const children = childCategories(cat.id);
         const expanded = children.length > 0 && expandedCategories.has(cat.id);
+        const count = categoryCount(cat.id);
         return `
             <li class="cat-group${expanded ? ' expanded' : ''}">
                 <div class="cat-row">
-                    <a href="#" data-id="${escapeHtml(cat.id)}" class="${cat.id === currentCategory ? 'active' : ''}">${escapeHtml(cat.name)}</a>
+                    <a href="#" data-id="${escapeHtml(cat.id)}" class="${cat.id === currentCategory ? 'active' : ''}"><span>${escapeHtml(cat.name)}</span><span class="cat-count">${count}</span></a>
                     ${children.length ? `
                     <button type="button" class="cat-toggle" data-toggle="${escapeHtml(cat.id)}" aria-expanded="${expanded}" aria-label="Toggle ${escapeHtml(cat.name)} subcategories">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -78,7 +86,7 @@ function renderCategories() {
                 <div class="sub-wrap">
                     <ul class="sub-list">
                         ${children.map(child => `
-                        <li><a href="#" data-id="${escapeHtml(child.id)}" class="${child.id === currentCategory ? 'active' : ''}">${escapeHtml(child.name)}</a></li>`).join('')}
+                        <li><a href="#" data-id="${escapeHtml(child.id)}" class="${child.id === currentCategory ? 'active' : ''}"><span>${escapeHtml(child.name)}</span><span class="cat-count">${categoryCount(child.id)}</span></a></li>`).join('')}
                     </ul>
                 </div>` : ''}
             </li>
@@ -212,11 +220,15 @@ function renderProducts() {
         return matchesCategory && matchesSearch;
     });
 
-    // 更新标题（子分类显示全链名，如 Fryer Series · CMR Series）
+    // 更新标题（子分类显示全链名，如 Fryer Series · CMR Series）与型号计数
     if (titleElement) {
         const title = currentCategory === 'all' ? 'All Products' : (categoryChainName(currentCategory) || 'All Products');
         titleElement.textContent = title;
         document.title = `${title} | Guangzhou Kingfood Catering Equipment`;
+    }
+    const countEl = document.getElementById('productsCount');
+    if (countEl) {
+        countEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'Model' : 'Models'}`;
     }
 
     // 分页计算（使用当前 currentPage，不再强制重置）
@@ -229,20 +241,27 @@ function renderProducts() {
     productGrid.innerHTML = '';
 
     if (totalItems === 0) {
-        productGrid.innerHTML = '<p style="grid-column:1/-1; text-align:center; color:#888;">No products found.</p>';
+        productGrid.innerHTML = '<p>No products found in this category.</p>';
         if (paginationContainer) paginationContainer.innerHTML = '';
         return;
     }
 
-    const htmlString = paginatedItems.map(product => `
+    const htmlString = paginatedItems.map(product => {
+        const catLabel = categoryChainName(product.category);
+        return `
        <a href="./product_details/product.html?id=${encodeURIComponent(product.id)}" class="product-card-link">
             <div class="product-card">
-                <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy">
+                <div class="product-card-media">
+                    <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy">
+                </div>
+                ${catLabel ? `<span class="product-card-cat">${escapeHtml(catLabel)}</span>` : ''}
                 <h3>${escapeHtml(product.name)}</h3>
                 <p>${escapeHtml(product.description)}</p>
+                <div class="product-card-foot"><span>Inspect Spec</span><span>→</span></div>
             </div>
         </a>
-    `).join('');
+    `;
+    }).join('');
 
     productGrid.innerHTML = htmlString;
 
@@ -281,6 +300,24 @@ document.addEventListener('DOMContentLoaded', async () => {
     restoreCategoryFromUrl();
     renderCategories();
     renderProducts();
+
+    // 同步页脚产品系列链接（与 data.js 顶级分类保持一致）
+    const footerCats = document.getElementById('catalogFooterCats');
+    if (footerCats) {
+        const topCats = parentCategories().filter(c => c.id !== 'all');
+        if (topCats.length) {
+            footerCats.innerHTML = topCats.map(c =>
+                `<li><a href="index.html?cat=${encodeURIComponent(c.id)}" data-footer-cat="${escapeHtml(c.id)}">${escapeHtml(c.name)}</a></li>`
+            ).join('');
+            footerCats.addEventListener('click', (e) => {
+                const a = e.target.closest('a[data-footer-cat]');
+                if (!a) return;
+                e.preventDefault();
+                selectCategory(a.dataset.footerCat);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+    }
 
     // 鼠标按下不转移焦点：面板展开让侧边栏出现滚动后，Chrome 会把焦点元素
     // "显现"回视野并滚动整个页面，表现为上方分类被整体顶走；键盘 Tab 导航不受影响

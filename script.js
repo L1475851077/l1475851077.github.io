@@ -76,6 +76,84 @@ function categoryName(id) {
   return parent ? parent.name + ' · ' + hit.name : hit.name;
 }
 
+// ===== 首页产品系列卡片配置（图标与简述，未命中 id 自动走默认项）=====
+const HOME_CATEGORY_META = {
+  fridge: {
+    desc: 'Upright freezers, chillers, prep counters, and stainless cold storage for kitchens.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6Z"/><path d="M5 10h14"/><path d="M15 7v6"/></svg>'
+  },
+  oven: {
+    desc: 'Deck ovens, convection ovens, proofers, and baking lines built for consistent heat.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 6.5h.01"/><path d="M11 6.5h.01"/><rect x="7" y="12" width="10" height="5" rx="1"/></svg>'
+  },
+  worktable: {
+    desc: 'Heavy-duty slicers, mixers, choppers, and stainless prep tables for daily volume.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M5 7v13"/><path d="M19 7v13"/><path d="M5 15h14"/><path d="M8 7V4h8v3"/></svg>'
+  },
+  dishwasher: {
+    desc: 'Commercial beverage prep, ice solutions, coffee counters, and bar dishwashing.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg>'
+  },
+  cabinet: {
+    desc: 'Heated display showcases, cooking ranges, warmers, and modular kitchen stations.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18"/><path d="M5 11V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5"/><path d="M4 11v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M10 15h4"/></svg>'
+  },
+  fryer: {
+    desc: 'High-recovery gas and electric commercial fryers engineered for crisp, fast output.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>'
+  },
+  _default: {
+    desc: 'Commercial-grade catering equipment built for reliable hospitality performance.',
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>'
+  }
+};
+
+function renderHomeCategories(categories, products) {
+  const grid = document.getElementById('homeCategoriesGrid');
+  const footerLinks = document.getElementById('footerCategoryLinks');
+  const allCats = Array.isArray(categories) ? categories : [];
+  const allProds = Array.isArray(products) ? products : [];
+  const topCats = allCats.filter(c => c && c.id !== 'all' && !c.parent);
+
+  if (grid && topCats.length) {
+    grid.innerHTML = topCats.map((cat, idx) => {
+      const meta = HOME_CATEGORY_META[cat.id] || HOME_CATEGORY_META._default;
+      const children = allCats.filter(c => c.parent === cat.id);
+      const subtreeIds = new Set([cat.id, ...children.map(c => c.id)]);
+      const count = allProds.filter(p => subtreeIds.has(p.category)).length;
+      let badgeText = 'Commercial Series';
+      if (children.length > 0) {
+        badgeText = children.map(c => c.name.replace(/\s+Series$/i, '')).join(' · ') + ' Series';
+      } else if (count > 0) {
+        badgeText = count + (count === 1 ? ' Model Available' : ' Models Available');
+      }
+      const num = String(idx + 1).padStart(2, '0');
+      return `
+        <a href="products/index.html?cat=${encodeURIComponent(cat.id)}" class="cat-card">
+          <div class="cat-card-top">
+            <span class="cat-icon">${meta.icon}</span>
+            <span class="cat-num">${num}</span>
+          </div>
+          <h3>${escapeHtml(cat.name)}</h3>
+          <p>${escapeHtml(meta.desc)}</p>
+          <div class="cat-card-foot">
+            <span class="cat-meta">${escapeHtml(badgeText)}</span>
+            <span class="cat-go">Explore
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>
+      `;
+    }).join('');
+  }
+
+  if (footerLinks && topCats.length) {
+    footerLinks.innerHTML = topCats.map(cat =>
+      `<li><a href="products/index.html?cat=${encodeURIComponent(cat.id)}">${escapeHtml(cat.name)}</a></li>`
+    ).join('');
+  }
+}
+
 function renderHotProducts(products) {
   const container = document.getElementById('hotProductsGrid');
   if (!container) return;
@@ -91,17 +169,27 @@ function renderHotProducts(products) {
       <span class="p-cat">${escapeHtml(categoryName(product.category))}</span>
       <h3>${escapeHtml(product.name)}</h3>
       <p>${escapeHtml(product.description || '')}</p>
+      <div class="p-card-foot">
+        <span>View Details</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
     </a>
   `).join('');
 }
 
 // ===== 页面加载完成后初始化 =====
 document.addEventListener('DOMContentLoaded', () => {
-  // 热销位：等合并数据源就绪（products-data.js 未引入的页面回退 data.js 全局 PRODUCTS）
+  // 分类入口 + 热销位：等合并数据源就绪（products-data.js 未引入的页面回退 data.js 全局变量）
   const catalogPromise = window.productsDataReady
     ? window.productsDataReady
-    : Promise.resolve({ products: typeof PRODUCTS !== 'undefined' ? PRODUCTS : [] });
-  catalogPromise.then(data => renderHotProducts(data.products));
+    : Promise.resolve({
+        categories: typeof CATEGORIES !== 'undefined' ? CATEGORIES : [],
+        products: typeof PRODUCTS !== 'undefined' ? PRODUCTS : []
+      });
+  catalogPromise.then(data => {
+    renderHomeCategories(data.categories, data.products);
+    renderHotProducts(data.products);
+  });
 
   const hamburger = document.getElementById('hamburger');
   const nav = document.getElementById('mainNav');

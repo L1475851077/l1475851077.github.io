@@ -1,0 +1,679 @@
+/* ============================================================
+   noir-theme.css — Kingfood 全站黑金精密工业公共样式（单一来源）
+   收敛：设计令牌 + 黑金吸顶页头(含移动端汉堡抽屉) + 4 栏黑金页脚 +
+         香槟金液态玻璃悬浮按钮 + 2×2 黑金液态玻璃联系弹窗 + 404 面板
+   用法：<body class="noir-site ..."> 并引入 /noir-theme.css
+   ============================================================ */
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+:root {
+  --noir-bg: #08090B;
+  --noir-elev: #111318;
+  --noir-panel: #16181F;
+  --noir-text: #F4F4F6;
+  --noir-muted: #9A9FA8;
+  --noir-line: rgba(255, 255, 255, 0.11);
+  --noir-gold: #C8A45D;
+  --noir-gold-hover: #DFBC74;
+  --noir-gold-soft: rgba(200, 164, 93, 0.13);
+  --noir-gold-line: rgba(200, 164, 93, 0.42);
+  --noir-serif: 'Georgia', 'Times New Roman', serif;
+  --noir-font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===== 基础暗黑底色与统一中轴宽度 ===== */
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body.noir-site {
+  font-family: var(--noir-font);
+  background-color: var(--noir-bg) !important;
+  color: var(--noir-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body.noir-site .container,
+body.noir-site .wrap {
+  width: min(92%, 1440px);
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ===== 通用黑金按钮 ===== */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background: var(--noir-gold);
+  color: #0B0C0F;
+  border: 1px solid var(--noir-gold);
+  border-radius: 2px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.25s, border-color 0.25s, transform 0.15s;
+}
+.btn-gold:hover {
+  background: var(--noir-gold-hover);
+  border-color: var(--noir-gold-hover);
+  color: #0B0C0F;
+  transform: translateY(-1px);
+}
+.btn-gold:active { transform: scale(0.97); }
+
+.btn-noir-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: transparent;
+  color: #E5E7EB;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 2px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.btn-noir-ghost:hover {
+  border-color: var(--noir-gold-line);
+  color: var(--noir-gold);
+  background: var(--noir-gold-soft);
+}
+
+/* ===== 黑金吸顶页头（全站统一 + 移动端汉堡抽屉）===== */
+body.noir-site header.noir-hdr {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(8, 9, 11, 0.84);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--noir-line);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+body.noir-site header.noir-hdr.scrolled {
+  background: rgba(8, 9, 11, 0.96);
+  border-bottom-color: rgba(200, 164, 93, 0.24);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+body.noir-site header.noir-hdr .noir-hdr-inner {
+  height: 78px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.noir-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.noir-logo .logo-img {
+  height: 40px;
+  width: auto;
+  margin-right: 0;
+}
+.noir-logo .logo-text {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: #fff;
+}
+.noir-logo .logo-sub {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--noir-gold);
+  margin-top: 4px;
+}
+
+body.noir-site .noir-hdr .hamburger {
+  display: none;
+  background: none;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  color: #fff;
+}
+body.noir-site .noir-hdr .hamburger svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+body.noir-site .noir-hdr nav {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;
+}
+body.noir-site .noir-hdr nav a {
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+  transition: color 0.2s;
+}
+body.noir-site .noir-hdr nav a:hover,
+body.noir-site .noir-hdr nav a.nav-current {
+  color: var(--noir-gold);
+}
+
+/* ===== 4 栏黑金专业页脚（全站统一）===== */
+body.noir-site footer.site-footer.noir-footer {
+  background: var(--noir-bg);
+  color: var(--noir-muted);
+  padding: 0 0 44px;
+  text-align: left;
+  flex-shrink: 0;
+}
+.noir-ftr-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 0.9fr 1.2fr;
+  gap: 48px;
+  padding: 56px 0 44px;
+  border-top: 1px solid var(--noir-line);
+  border-bottom: 1px solid var(--noir-line);
+}
+.noir-ftr-brand p {
+  margin-top: 16px;
+  max-width: 320px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--noir-muted);
+}
+.noir-ftr-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.noir-ftr-socials a {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--noir-line);
+  color: #D5D8DF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.noir-ftr-socials a svg { width: 16px; height: 16px; }
+.noir-ftr-socials a:hover {
+  background: var(--noir-gold);
+  border-color: var(--noir-gold);
+  color: #0B0C0F;
+}
+.noir-ftr-col h4 {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 18px;
+}
+.noir-ftr-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.noir-ftr-col li {
+  font-size: 13.5px;
+  color: var(--noir-muted);
+  line-height: 1.55;
+}
+.noir-ftr-col a {
+  color: var(--noir-muted);
+  transition: color 0.2s;
+}
+.noir-ftr-col a:hover {
+  color: var(--noir-gold);
+}
+.noir-ftr-copy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 24px;
+  font-size: 12.5px;
+  color: #7C828D;
+}
+
+/* ===== 香槟金液态玻璃悬浮联系按钮（全站唯一源）===== */
+body.noir-site .contact-float-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  background: linear-gradient(135deg, rgba(235, 200, 122, 0.42) 0%, rgba(196, 156, 78, 0.28) 52%, rgba(226, 188, 108, 0.38) 100%);
+  color: #FFFDF7;
+  border: 1px solid rgba(255, 238, 192, 0.62);
+  -webkit-backdrop-filter: blur(18px) saturate(190%);
+  backdrop-filter: blur(18px) saturate(190%);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 6px rgba(8, 9, 11, 0.55);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.48),
+    0 0 28px rgba(200, 164, 93, 0.34),
+    inset 0 1.5px 1px rgba(255, 252, 240, 0.72),
+    inset 0 -2px 8px rgba(200, 164, 93, 0.38);
+  transition: transform 0.28s cubic-bezier(.22,.61,.36,1), background 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+body.noir-site .contact-float-btn::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  top: 2px;
+  height: 46%;
+  border-radius: 999px;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.46) 0%, rgba(255, 255, 255, 0.04) 100%);
+}
+body.noir-site .contact-float-btn::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -60%;
+  width: 46%;
+  pointer-events: none;
+  transform: skewX(-24deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+  transition: left 0.6s cubic-bezier(.22,.61,.36,1);
+}
+body.noir-site .contact-float-btn svg {
+  position: relative;
+  z-index: 1;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: #FFF4D4;
+  stroke-width: 2;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.45));
+}
+body.noir-site .contact-float-btn:hover {
+  background: linear-gradient(135deg, rgba(242, 210, 136, 0.58) 0%, rgba(208, 168, 90, 0.44) 52%, rgba(236, 198, 118, 0.54) 100%);
+  color: #FFFDF7;
+  border-color: rgba(255, 246, 218, 0.85);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.56),
+    0 0 38px rgba(223, 188, 116, 0.52),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -2px 10px rgba(223, 188, 116, 0.48);
+}
+body.noir-site .contact-float-btn:hover::after { left: 130%; }
+
+/* ===== 黑金液态玻璃 2×2 联系弹窗（全站唯一源）===== */
+body.noir-site .contact-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(5, 6, 10, 0.56);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  overflow: auto;
+  padding: 24px 0;
+}
+body.noir-site .contact-modal.open { animation: noir-modal-fade 0.25s ease-out; }
+body.noir-site .contact-modal.open .contact-modal-content { animation: noir-modal-pop 0.32s cubic-bezier(.22,.61,.36,1); }
+body.noir-site .contact-modal.closing { animation: noir-modal-fade-out 0.2s ease-in forwards; }
+body.noir-site .contact-modal.closing .contact-modal-content { animation: noir-modal-pop-out 0.2s ease-in forwards; }
+@keyframes noir-modal-fade { from { opacity: 0; } }
+@keyframes noir-modal-pop { from { opacity: 0; transform: scale(0.93) translateY(14px); } }
+@keyframes noir-modal-fade-out { to { opacity: 0; } }
+@keyframes noir-modal-pop-out { to { opacity: 0; transform: scale(0.96) translateY(8px); } }
+
+body.noir-site .contact-modal-content {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(155deg, rgba(30, 32, 42, 0.74) 0%, rgba(13, 15, 22, 0.72) 58%, rgba(30, 24, 16, 0.78) 100%);
+  -webkit-backdrop-filter: blur(28px) saturate(185%);
+  backdrop-filter: blur(28px) saturate(185%);
+  color: var(--noir-text);
+  border: 1px solid rgba(255, 238, 194, 0.34);
+  border-radius: 18px;
+  margin: 1.5% auto;
+  padding: 30px 34px 28px;
+  width: 92%;
+  max-width: 720px;
+  text-align: center;
+  box-shadow:
+    0 36px 90px rgba(0, 0, 0, 0.72),
+    0 0 54px rgba(200, 164, 93, 0.18),
+    inset 0 1.5px 1px rgba(255, 252, 242, 0.44),
+    inset 0 -1px 0 rgba(200, 164, 93, 0.24);
+}
+body.noir-site .contact-modal-content::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 110px;
+  pointer-events: none;
+  background: radial-gradient(ellipse 90% 100% at 50% 0%, rgba(255, 252, 240, 0.16) 0%, rgba(255, 255, 255, 0) 72%);
+}
+body.noir-site .contact-modal-content > * { position: relative; z-index: 1; }
+
+body.noir-site .contact-modal h2 {
+  color: #fff;
+  font-weight: 300;
+  font-size: 25px;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+body.noir-site .modal-product-ctx {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--noir-gold-hover);
+  background: var(--noir-gold-soft);
+  border: 1px solid var(--noir-gold-line);
+  border-radius: 999px;
+  padding: 5px 14px;
+  margin: 0 auto 14px;
+  max-width: 92%;
+}
+body.noir-site .contact-modal .close {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.8);
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+body.noir-site .contact-modal .close:hover {
+  background: rgba(200, 164, 93, 0.24);
+  border-color: rgba(255, 238, 194, 0.6);
+  color: #FFF4D4;
+  transform: rotate(90deg);
+}
+body.noir-site .contact-modal .btn,
+body.noir-site .contact-option .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 9px 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, rgba(235, 200, 122, 0.44) 0%, rgba(196, 156, 78, 0.30) 55%, rgba(226, 188, 108, 0.40) 100%);
+  color: #FFFDF7;
+  border: 1px solid rgba(255, 238, 192, 0.56);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.52);
+  transition: background 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+body.noir-site .contact-modal .btn:hover,
+body.noir-site .contact-option .btn:hover {
+  background: linear-gradient(135deg, rgba(242, 210, 136, 0.64) 0%, rgba(208, 168, 90, 0.48) 55%, rgba(236, 198, 118, 0.58) 100%);
+  border-color: rgba(255, 246, 218, 0.85);
+  color: #FFFDF7;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4), 0 0 20px rgba(200, 164, 93, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+body.noir-site .contact-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+body.noir-site .contact-option {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.025) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 14px;
+  padding: 16px 16px 14px;
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 10px 24px rgba(0, 0, 0, 0.25);
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
+}
+body.noir-site .contact-option:hover {
+  background: linear-gradient(160deg, rgba(200, 164, 93, 0.14) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border-color: rgba(255, 238, 194, 0.45);
+  transform: translateY(-2px);
+}
+body.noir-site .contact-option h3 {
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+body.noir-site .qr-code {
+  width: 150px;
+  height: 150px;
+  margin: 12px auto 8px;
+  padding: 6px;
+  background: #fff;
+  border: none;
+  border-radius: 10px;
+  display: block;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.36);
+  transition: transform 0.3s ease;
+}
+body.noir-site .qr-code.animate { animation: noirQrShake 0.6s ease; }
+@keyframes noirQrShake {
+  0% { transform: scale(1); }
+  20% { transform: scale(1.12) rotate(-2deg); }
+  40% { transform: scale(1.15) rotate(2deg); }
+  60% { transform: scale(1.12) rotate(-1deg); }
+  80% { transform: scale(1.13) rotate(1deg); }
+  100% { transform: scale(1); }
+}
+body.noir-site .note {
+  color: var(--noir-muted);
+  font-size: 12.5px;
+  margin-top: 0;
+}
+
+/* ===== 黑金 404 通用面板 ===== */
+.noir-404-wrap {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 0 88px;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(200, 164, 93, 0.10), transparent 46%),
+    var(--noir-bg);
+}
+.noir-404-card {
+  max-width: 580px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 52px 36px;
+  text-align: center;
+  background: var(--noir-elev);
+  border: 1px solid var(--noir-gold-line);
+  border-radius: 4px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.noir-404-card .detail-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--noir-gold);
+  margin-bottom: 14px;
+}
+.noir-404-card .detail-kicker::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--noir-gold);
+}
+.noir-404-card h1 {
+  font-size: 32px;
+  font-weight: 300;
+  color: #fff;
+  margin-bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.noir-404-card h1 svg {
+  width: 26px;
+  height: 26px;
+  color: var(--noir-gold);
+  flex: none;
+}
+.noir-404-card p {
+  font-size: 14.5px;
+  color: var(--noir-muted);
+  margin-bottom: 10px;
+}
+.noir-404-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+/* ===== 公共响应式（页头汉堡抽屉 + 页脚 + 弹窗）===== */
+@media (max-width: 1120px) {
+  .noir-ftr-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  body.noir-site header.noir-hdr .noir-hdr-inner {
+    height: 64px;
+    gap: 16px;
+  }
+  .noir-hdr-cta { display: none !important; }
+  body.noir-site .noir-hdr .hamburger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+  }
+  body.noir-site .noir-hdr nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #0F1116;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--noir-gold-line);
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 0;
+    margin-left: 0;
+    z-index: 1000;
+    display: flex;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0s linear 0.25s;
+  }
+  body.noir-site .noir-hdr nav.show {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+  body.noir-site .noir-hdr nav a {
+    padding: 14px 5%;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  body.noir-site .noir-hdr nav a:last-child { border-bottom: none; }
+  body.noir-site .noir-hdr nav a:hover { background: rgba(200, 164, 93, 0.08); }
+  .noir-ftr-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 560px) {
+  body.noir-site .contact-options {
+    grid-template-columns: 1fr;
+  }
+  body.noir-site .contact-modal-content {
+    padding: 26px 20px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.noir-site .contact-modal,
+  body.noir-site .contact-modal .contact-modal-content,
+  body.noir-site .contact-float-btn::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
