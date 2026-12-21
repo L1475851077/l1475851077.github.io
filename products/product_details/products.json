@@ -80,7 +80,8 @@
       "Gas/Volts (V)": "380",
       "Power (BTU/KW)": "11",
       "N/W (KGS)": "100",
-      "G/W (KGS)": "120"
+      "G/W (KGS)": "120",
+      "Model": "EOA-61-AC"
     },
     "isHot": false,
     "description": "6 layer combi-oven with 10.1 inch touch screen digital control With boiler"
