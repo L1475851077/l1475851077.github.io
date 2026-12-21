@@ -28,6 +28,10 @@ var CATEGORIES = [
         "name": "Fryer Series"
     },
     {
+        "id": "stainless",
+        "name": "Stainless Steel Equipment"
+    },
+    {
         "id": "cmr",
         "name": "CMR Series",
         "parent": "fryer"
@@ -41,6 +45,336 @@ var CATEGORIES = [
         "id": "bmr",
         "name": "BMR Series",
         "parent": "fryer"
+    },
+    {
+        "id": "bar-cooler",
+        "name": "Bar Cooler",
+        "parent": "fridge"
+    },
+    {
+        "id": "beverage-cabinet",
+        "name": "Beverage Cabinet",
+        "parent": "fridge"
+    },
+    {
+        "id": "cake-showcase",
+        "name": "Cake Showcase",
+        "parent": "fridge"
+    },
+    {
+        "id": "chiller",
+        "name": "Chiller",
+        "parent": "fridge"
+    },
+    {
+        "id": "pizza-counter",
+        "name": "Pizza Counter",
+        "parent": "fridge"
+    },
+    {
+        "id": "pizza-display",
+        "name": "Gastronomie Pizza Display",
+        "parent": "fridge"
+    },
+    {
+        "id": "ice-maker",
+        "name": "Ice Maker",
+        "parent": "fridge"
+    },
+    {
+        "id": "ice-cream-machine",
+        "name": "Ice Cream Machine",
+        "parent": "fridge"
+    },
+    {
+        "id": "convection-oven",
+        "name": "Convection Oven",
+        "parent": "oven"
+    },
+    {
+        "id": "pizza-oven",
+        "name": "Pizza Oven",
+        "parent": "oven"
+    },
+    {
+        "id": "pizza-machine",
+        "name": "Pizza Machine",
+        "parent": "oven"
+    },
+    {
+        "id": "dough-mixer",
+        "name": "Dough Mixer",
+        "parent": "oven"
+    },
+    {
+        "id": "planetary-mixer",
+        "name": "Planetary Mixer",
+        "parent": "oven"
+    },
+    {
+        "id": "dough-sheeter",
+        "name": "Dough Sheeter",
+        "parent": "oven"
+    },
+    {
+        "id": "egg-beater",
+        "name": "Egg Beater",
+        "parent": "oven"
+    },
+    {
+        "id": "proofer",
+        "name": "Proofer & Fermentation",
+        "parent": "oven"
+    },
+    {
+        "id": "microwave-oven",
+        "name": "Microwave Oven",
+        "parent": "oven"
+    },
+    {
+        "id": "food-smoker",
+        "name": "Food Smoker",
+        "parent": "oven"
+    },
+    {
+        "id": "food-cutters",
+        "name": "Food Cutters",
+        "parent": "worktable"
+    },
+    {
+        "id": "slicers",
+        "name": "Slicers",
+        "parent": "worktable"
+    },
+    {
+        "id": "meat-grinder",
+        "name": "Meat Grinder",
+        "parent": "worktable"
+    },
+    {
+        "id": "meat-mixer",
+        "name": "Meat Mixer",
+        "parent": "worktable"
+    },
+    {
+        "id": "meat-tenderizer",
+        "name": "Meat Tenderizer",
+        "parent": "worktable"
+    },
+    {
+        "id": "bone-saw",
+        "name": "Bone Saw",
+        "parent": "worktable"
+    },
+    {
+        "id": "commercial-blender",
+        "name": "Commercial Blender",
+        "parent": "worktable"
+    },
+    {
+        "id": "hamburger-machine",
+        "name": "Hamburger Press & Machine",
+        "parent": "worktable"
+    },
+    {
+        "id": "packaging-machine",
+        "name": "Vacuum & Packaging Machine",
+        "parent": "worktable"
+    },
+    {
+        "id": "potato-peeler",
+        "name": "Potato Peeler",
+        "parent": "worktable"
+    },
+    {
+        "id": "powder-mill",
+        "name": "Powder Mill",
+        "parent": "worktable"
+    },
+    {
+        "id": "vacuum-pickling",
+        "name": "Vacuum Pickling Machine",
+        "parent": "worktable"
+    },
+    {
+        "id": "coffee-machine",
+        "name": "Coffee Machine & Grinder",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "coffee-boiler",
+        "name": "Coffee Boiler",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "water-boiler",
+        "name": "Water Boiler",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "juice-dispenser",
+        "name": "Juice Dispenser",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "slush-machine",
+        "name": "Slush Machine",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "ice-crusher",
+        "name": "Ice Crusher",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "juicer",
+        "name": "Orange & Sugar Cane Juicer",
+        "parent": "dishwasher"
+    },
+    {
+        "id": "griddle",
+        "name": "Grill & Griddle",
+        "parent": "cabinet"
+    },
+    {
+        "id": "gas-stove",
+        "name": "Gas Burner & Stove",
+        "parent": "cabinet"
+    },
+    {
+        "id": "combination-oven",
+        "name": "Combination Oven",
+        "parent": "cabinet"
+    },
+    {
+        "id": "induction-cooker",
+        "name": "Induction Cooker",
+        "parent": "cabinet"
+    },
+    {
+        "id": "salamander",
+        "name": "Salamander",
+        "parent": "cabinet"
+    },
+    {
+        "id": "stir-fry-machine",
+        "name": "Stir Fry Machine",
+        "parent": "cabinet"
+    },
+    {
+        "id": "oil-filter-cart",
+        "name": "Oil Filter Cart",
+        "parent": "cabinet"
+    },
+    {
+        "id": "food-warmer",
+        "name": "Food Warmer",
+        "parent": "cabinet"
+    },
+    {
+        "id": "bain-marie",
+        "name": "Bain Marie",
+        "parent": "cabinet"
+    },
+    {
+        "id": "display-warmer",
+        "name": "Food Display Warmer",
+        "parent": "cabinet"
+    },
+    {
+        "id": "soup-sauce-warmer",
+        "name": "Soup Kettle & Sauce Warmer",
+        "parent": "cabinet"
+    },
+    {
+        "id": "sous-vide",
+        "name": "Sous Vide",
+        "parent": "cabinet"
+    },
+    {
+        "id": "waffle-maker",
+        "name": "Waffle Maker",
+        "parent": "cabinet"
+    },
+    {
+        "id": "crepe-maker",
+        "name": "Crepe Maker",
+        "parent": "cabinet"
+    },
+    {
+        "id": "pasta-cooker",
+        "name": "Pasta Cooker",
+        "parent": "cabinet"
+    },
+    {
+        "id": "snack-machine",
+        "name": "Snack Food Equipment",
+        "parent": "cabinet"
+    },
+    {
+        "id": "electric-fryer",
+        "name": "Electric Fryer",
+        "parent": "fryer"
+    },
+    {
+        "id": "gas-fryer",
+        "name": "Gas Fryer",
+        "parent": "fryer"
+    },
+    {
+        "id": "donut-fryer",
+        "name": "Donut Fryer",
+        "parent": "fryer"
+    },
+    {
+        "id": "pressure-fryer",
+        "name": "Pressure Fryer",
+        "parent": "fryer"
+    },
+    {
+        "id": "ss-work-table",
+        "name": "Work Table",
+        "parent": "stainless"
+    },
+    {
+        "id": "single-double-sink",
+        "name": "Single & Double Sink",
+        "parent": "stainless"
+    },
+    {
+        "id": "hand-sink",
+        "name": "Hand Sink",
+        "parent": "stainless"
+    },
+    {
+        "id": "wall-shelf-cabinet",
+        "name": "Wall Shelf & Cabinet",
+        "parent": "stainless"
+    },
+    {
+        "id": "ss-shelf",
+        "name": "Shelf",
+        "parent": "stainless"
+    },
+    {
+        "id": "cart-trolley",
+        "name": "Cart & Trolley",
+        "parent": "stainless"
+    },
+    {
+        "id": "buffet-service",
+        "name": "Buffet Service",
+        "parent": "stainless"
+    },
+    {
+        "id": "cup-dispenser",
+        "name": "Cup Dispenser",
+        "parent": "stainless"
+    },
+    {
+        "id": "waste-bin-holder",
+        "name": "Waste Bin & Holder",
+        "parent": "stainless"
     }
 ];
 
