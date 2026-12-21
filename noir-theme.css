@@ -208,6 +208,25 @@ body.noir-site footer.site-footer.noir-footer {
   border-top: 1px solid var(--noir-line);
   border-bottom: 1px solid var(--noir-line);
 }
+.noir-ftr-brand .noir-footer-logo {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(200, 164, 93, 0.34);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.noir-ftr-brand .noir-footer-logo:hover {
+  border-color: var(--noir-gold);
+  transform: translateY(-1px);
+}
+.noir-ftr-brand .noir-footer-logo img {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
 .noir-ftr-brand p {
   margin-top: 16px;
   max-width: 320px;

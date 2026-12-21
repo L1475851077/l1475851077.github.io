@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <defs>
+    
+    <linearGradient id="metalBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9ecef" />
+      <stop offset="22%" stop-color="#d5d9dd" />
+      <stop offset="45%" stop-color="#eef1f3" />
+      <stop offset="70%" stop-color="#c3c8cd" />
+      <stop offset="100%" stop-color="#aeb4ba" />
+    </linearGradient>
+
+    
+    <radialGradient id="metalSheen" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#6c737a" stop-opacity="0.22" />
+    </radialGradient>
+
+    
+    <filter id="brushedMetal" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.35" numOctaves="3" seed="7" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise" />
+      <feComponentTransfer in="grayNoise" result="softNoise">
+        <feFuncA type="linear" slope="0.16" />
+      </feComponentTransfer>
+      <feBlend mode="multiply" in="SourceGraphic" in2="softNoise" />
+    </filter>
+
+    
+    <linearGradient id="goldArc" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#be8422" />
+      <stop offset="28%" stop-color="#d69e36" />
+      <stop offset="58%" stop-color="#e9c572" />
+      <stop offset="85%" stop-color="#f6e5be" />
+      <stop offset="100%" stop-color="#fbf3df" stop-opacity="0.5" />
+    </linearGradient>
+
+    
+    <linearGradient id="logoDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#191e23" />
+      <stop offset="100%" stop-color="#0d1013" />
+    </linearGradient>
+  </defs>
+
+  
+  <g id="background">
+    <rect width="1200" height="540" fill="url(#metalBase)" filter="url(#brushedMetal)" />
+    <rect width="1200" height="540" fill="url(#metalSheen)" />
+  </g>
+
+  
+  <g id="gold-swoosh">
+    <path d="M 248 214 C 445 98, 725 102, 942 192 C 730 122, 465 134, 248 214 Z" fill="url(#goldArc)" />
+  </g>
+
+  
+  <g id="kingfood-wordmark" fill="url(#logoDark)" transform="translate(-2, 0)">
+    
+    <path d="M 116 225 H 135 V 331 H 116 Z M 135 273 L 204 225 H 238 L 164 277 L 240 331 H 206 L 135 280 Z" />
+    
+    <path d="M 264 225 H 283 V 331 H 264 Z" />
+    
+    <path d="M 309 331 V 225 H 332 L 405 307 V 225 H 424 V 331 H 401 L 328 249 V 331 Z" />
+    
+    <path d="M 556 225 H 478 A 30 30 0 0 0 448 255 V 301 A 30 30 0 0 0 478 331 H 536 A 26 26 0 0 0 562 305 V 269 H 506 V 287 H 543 V 302 A 10 10 0 0 1 533 312 H 479 A 12 12 0 0 1 467 300 V 256 A 12 12 0 0 1 479 244 H 556 Z" />
+    
+    <path d="M 686 225 H 612 A 26 26 0 0 0 586 251 V 331 H 605 V 287 H 678 V 269 H 605 V 254 A 10 10 0 0 1 615 244 H 686 Z" />
+    
+    <path fill-rule="evenodd" d="M 738 225 H 790 A 32 32 0 0 1 822 257 V 299 A 32 32 0 0 1 790 331 H 738 A 32 32 0 0 1 706 299 V 257 A 32 32 0 0 1 738 225 Z M 739 244 H 789 A 14 14 0 0 1 803 258 V 298 A 14 14 0 0 1 789 312 H 739 A 14 14 0 0 1 725 298 V 258 A 14 14 0 0 1 739 244 Z" />
+    
+    <path fill-rule="evenodd" d="M 874 225 H 926 A 32 32 0 0 1 958 257 V 299 A 32 32 0 0 1 926 331 H 874 A 32 32 0 0 1 842 299 V 257 A 32 32 0 0 1 874 225 Z M 875 244 H 925 A 14 14 0 0 1 939 258 V 298 A 14 14 0 0 1 925 312 H 875 A 14 14 0 0 1 861 298 V 258 A 14 14 0 0 1 875 244 Z" />
+    
+    <path fill-rule="evenodd" d="M 978 225 H 1054 A 34 34 0 0 1 1088 259 V 297 A 34 34 0 0 1 1054 331 H 978 Z M 997 244 H 1053 A 16 16 0 0 1 1069 260 V 296 A 16 16 0 0 1 1053 312 H 997 Z" />
+  </g>
+
+  
+  <g id="tagline" fill="#14181c" stroke="#14181c">
+    <line x1="114" y1="387" x2="226" y2="387" stroke-width="2.2" />
+    <text x="600" y="396" text-anchor="middle" stroke="none" font-family="&#39;Montserrat&#39;, &#39;Futura&#39;, &#39;Century Gothic&#39;, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="27" font-weight="500" letter-spacing="4.8">PROFESSIONAL KITCHEN EQUIPMENT</text>
+    <line x1="974" y1="387" x2="1086" y2="387" stroke-width="2.2" />
+  </g>
+</svg>
