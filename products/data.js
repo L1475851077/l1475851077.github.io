@@ -518,20 +518,6 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1797841022576.webp"
     },
     {
-        "id": "combination-oven-EOA-401-CMP",
-        "name": "20 layer -40 1/1 pan combi-oven with manual control With boiler",
-        "category": "combination-oven",
-        "description": "20 layer -40 1/1 pan combi-oven with manual control With boiler",
-        "image": "/products/product_images/img_1797842196466.webp"
-    },
-    {
-        "id": "combination-oven-EOA-401-AC",
-        "name": "20 layer -40 1/1 pan combi-oven with 10.1 inch touch screen digital control With boiler",
-        "category": "combination-oven",
-        "description": "20 layer -40 1/1 pan combi-oven with 10.1 inch touch screen digital control With boiler",
-        "image": "/products/product_images/img_1797842382668.webp"
-    },
-    {
         "id": "combination-oven-EOA-101-CMP",
         "name": "10 layer combi-oven with manual control With boiler",
         "category": "combination-oven",
@@ -544,6 +530,20 @@ var PRODUCTS = [
         "category": "combination-oven",
         "description": "10 layer combi-oven with 10.1 inch touch screen digital control With boiler",
         "image": "/products/product_images/img_1797844045874.webp"
+    },
+    {
+        "id": "combination-oven-EOA-401-CMP",
+        "name": "20 layer -40 1/1 pan combi-oven with manual control With boiler",
+        "category": "combination-oven",
+        "description": "20 layer -40 1/1 pan combi-oven with manual control With boiler",
+        "image": "/products/product_images/img_1797842196466.webp"
+    },
+    {
+        "id": "combination-oven-EOA-401-AC",
+        "name": "20 layer -40 1/1 pan combi-oven with 10.1 inch touch screen digital control With boiler",
+        "category": "combination-oven",
+        "description": "20 layer -40 1/1 pan combi-oven with 10.1 inch touch screen digital control With boiler",
+        "image": "/products/product_images/img_1797842382668.webp"
     },
     {
         "id": "combination-oven-EOA-201-CMP",
