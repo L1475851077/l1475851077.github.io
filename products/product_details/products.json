@@ -52,5 +52,36 @@
     },
     "isHot": false,
     "description": "6 layer combi-oven with manual control With boiler"
+  },
+  {
+    "id": "combination-oven-EOA-61-AC",
+    "name": "6 layer combi-oven with 10.1 inch touch screen digital control With boiler",
+    "category": "combination-oven",
+    "subtitle": "6 layer combi-oven with 10.1 inch touch screen digital control With boiler",
+    "image": "/products/product_images/img_1797841022576.webp",
+    "features": [
+      "With self-cleaning system, imported from Italy,",
+      "4 grade for cleaning, External high pressure spray gun",
+      "CPU imported from SAMSUNG,",
+      "With 100 menu storage, each menu have 5 steps",
+      "With secondary door, good heat insulation",
+      "Stop work when the door opening, and show\"DOOR\"",
+      "Material: S/S 304, 1.2mm thickness outside, S/S 201, 1.2mm thickness by side, S/S 304 8K mirror board，Philips high temperature lighting",
+      "With USB menu import and export function",
+      "Forward and reverse rotation fan",
+      "Adjustable temperature, time, humidity and wind speed",
+      "Temperature sensor inside",
+      "Multiple layers of roast or steaming",
+      "Over temperature protection (temperature limiter), water shortage protection"
+    ],
+    "specs": {
+      "Dimension (mm)": "847×836×868",
+      "Gas/Volts (V)": "380",
+      "Power (BTU/KW)": "11",
+      "N/W (KGS)": "100",
+      "G/W (KGS)": "120"
+    },
+    "isHot": false,
+    "description": "6 layer combi-oven with 10.1 inch touch screen digital control With boiler"
   }
 ]
