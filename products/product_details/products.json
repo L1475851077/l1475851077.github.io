@@ -149,5 +149,37 @@
     },
     "isHot": false,
     "description": "20 layer -40 1/1 pan combi-oven with 10.1 inch touch screen digital control With boiler"
+  },
+  {
+    "id": "combination-oven-EOA-101-CMP",
+    "name": "10 layer combi-oven with manual control With boiler",
+    "category": "combination-oven",
+    "subtitle": "10 layer combi-oven with manual control With boiler",
+    "image": "/products/product_images/img_1797843925744.webp",
+    "features": [
+      "With self-cleaning system, imported from Italy,",
+      "4 grade for cleaning, External high pressure spray gun",
+      "CPU imported from SAMSUNG,",
+      "With 50 menu storage, each menu have 5 steps",
+      "With secondary door, good heat insulation",
+      "Stop work when the door opening, and show\"DOOR\"",
+      "Material: S/S 304, 1.2mm thickness outside, S/S 201, 1.2mm thickness by side, S/S 304 8K mirror board",
+      "With USB menu import and export function",
+      "Forward and reverse rotation fan",
+      "Adjustable temperature, time, humidity and wind speed",
+      "Temperature sensor inside",
+      "Over temperature protection (temperature limiter), water shortage protection",
+      "Philips high temperature lighting"
+    ],
+    "specs": {
+      "Model": "EOA-101-CMP",
+      "Dimension (mm)": "847×836×1119",
+      "Gas/Volts (V)": "380",
+      "Power (BTU/KW)": "18.6",
+      "N/W (KGS)": "150",
+      "G/W (KGS)": "160"
+    },
+    "isHot": false,
+    "description": "10 layer combi-oven with manual control With boiler"
   }
 ]
