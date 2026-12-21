@@ -245,5 +245,37 @@
     },
     "isHot": false,
     "description": "20 layer combi-oven with manual control With boiler"
+  },
+  {
+    "id": "combination-oven-EOA-201-AC",
+    "name": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
+    "category": "combination-oven",
+    "subtitle": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
+    "image": "/products/product_images/img_1797844353630.webp",
+    "features": [
+      "With self-cleaning system, imported from Italy,",
+      "4 grade for cleaning, External high pressure spray gun",
+      "CPU imported from SAMSUNG,",
+      "With 100 menu storage, each menu have 5 steps",
+      "With secondary door, good heat insulation",
+      "Stop work when the door opening, and show\"DOOR\"",
+      "Material: S/S 304, 1.2mm thickness outside, S/S 201, 1.2mm thickness by side, S/S 304 8K mirror board，Philips high temperature lighting",
+      "With USB menu import and export function",
+      "Forward and reverse rotation fan",
+      "Adjustable temperature, time, humidity and wind speed",
+      "Temperature sensor inside",
+      "Multiple layers of roast or steaming",
+      "Over temperature protection (temperature limiter), water shortage protection"
+    ],
+    "specs": {
+      "Model": "EOA-201-AC",
+      "Dimension (mm)": "879×853×1950",
+      "Gas/Volts (V)": "380",
+      "Power (BTU/KW)": "37",
+      "N/W (KGS)": "267",
+      "G/W (KGS)": "280"
+    },
+    "isHot": false,
+    "description": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler"
   }
 ]

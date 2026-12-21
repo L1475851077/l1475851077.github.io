@@ -551,5 +551,12 @@ var PRODUCTS = [
         "category": "combination-oven",
         "description": "20 layer combi-oven with manual control With boiler",
         "image": "/products/product_images/img_1797844239976.webp"
+    },
+    {
+        "id": "combination-oven-EOA-201-AC",
+        "name": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
+        "category": "combination-oven",
+        "description": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
+        "image": "/products/product_images/img_1797844353630.webp"
     }
 ];
