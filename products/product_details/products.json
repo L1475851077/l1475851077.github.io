@@ -658,5 +658,107 @@
     },
     "isHot": false,
     "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V"
+  },
+  {
+    "id": "proofer-kf-sh-16c",
+    "name": "Commercial 16 Trays Proofer SH-16C",
+    "category": "proofer",
+    "subtitle": "Commercial 16 Trays Proofer SH-16C",
+    "image": "/products/product_images/img_1797951552815.webp",
+    "features": [
+      "Adopting knob type adjustment and easy to understand temperature and humidity",
+      "settings can provide an appropriate fermentation environment for bread.",
+      "The fan configuration ensures a more uniform temperature/ humidity inside the chamber.",
+      "Glass windows for real-time control of fermentation conditions"
+    ],
+    "specs": {
+      "Model": "SH-16C",
+      "PRODUCT SIZE": "500×700×1880mm",
+      "Voltage": "110/220V/50Hz/60Hz",
+      "Power": "2.6kW"
+    },
+    "isHot": false,
+    "description": "Commercial 16 Trays Proofer SH-16C"
+  },
+  {
+    "id": "proofer-kf-SH-32C",
+    "name": "Commercial 32 Trays Proofer SH-32C",
+    "category": "proofer",
+    "subtitle": "Commercial 32 Trays Proofer SH-32C",
+    "image": "/products/product_images/img_1797953074629.webp",
+    "features": [
+      "Adopting knob type adjustment and easy to understand temperature and humidity",
+      "settings can provide an appropriate fermentation environment for bread.",
+      "The fan configuration ensures a more uniform temperature/ humidity inside the chamber.",
+      "Glass windows for real-time control of fermentation conditions"
+    ],
+    "specs": {
+      "Model": "SH-32C",
+      "PRODUCT SIZE": "1000×700×1880mm",
+      "Voltage": "110/220V/50Hz/60Hz",
+      "Power": "2.8kW"
+    },
+    "isHot": false,
+    "description": "Commercial 32 Trays Proofer SH-32C"
+  },
+  {
+    "id": "proofer-kf-sh-6d",
+    "name": "Commercial 6 Trays Proofer SH-6D",
+    "category": "proofer",
+    "subtitle": "Commercial 6 Trays Proofer SH-6D",
+    "image": "/products/product_images/img_1797953690711.webp",
+    "features": [
+      "Adopting knob type adjustment and easy to understand temperature and humidity settings can provide an appropriate fermentation environment for bread.",
+      "The fan configuration ensures a more uniform temperature/ humidity inside the chamber. Glass windows for real-time control of",
+      "fermentation conditions."
+    ],
+    "specs": {
+      "Model": "SH-6D",
+      "PRODUCT SIZE": "610×700×915mm",
+      "Voltage": "110/220V/50Hz/60Hz",
+      "Power": "1.9kW"
+    },
+    "isHot": false,
+    "description": "Commercial 6 Trays Proofer SH-6D"
+  },
+  {
+    "id": "proofer-SH-6D-A",
+    "name": "Commercial 6 Trays Proofer SH-6D-A",
+    "category": "proofer",
+    "subtitle": "Commercial 6 Trays Proofer SH-6D-A",
+    "image": "/products/product_images/img_1797953912133.webp",
+    "features": [
+      "Adopting knob type adjustment and easy to understand temperature and humidity settings can provide an appropriate fermentation environment for bread.",
+      "The fan configuration ensures a more uniform temperature/ humidity inside the chamber. Glass windows for real-time control of",
+      "fermentation conditions."
+    ],
+    "specs": {
+      "Model": "SH-6D-A",
+      "PRODUCT SIZE": "500×700×1050mm",
+      "Voltage": "110/220V/50Hz/60Hz",
+      "Power": "1.9KW"
+    },
+    "isHot": false,
+    "description": "Commercial 6 Trays Proofer SH-6D-A"
+  },
+  {
+    "id": "proofer-SH-6D-B",
+    "name": "Commercial 6 Trays Proofer SH-6D-B",
+    "category": "proofer",
+    "subtitle": "Commercial 6 Trays Proofer SH-6D-B",
+    "image": "/products/product_images/img_1797954157941.webp",
+    "features": [
+      "Adopting knob type adjustment and easy to understand temperature and humidity settings can provide an appropriate fermentation environment for bread.",
+      "The fan configuration ensures a more uniform temperature/ humidity inside the chamber. Glass windows for real-time control of",
+      "fermentation conditions."
+    ],
+    "specs": {
+      "Model": "SH-6D-B",
+      "PRODUCT SIZE": "500×700×1050mm",
+      "Voltage": "110/220V/50Hz/60Hz",
+      "Power": "1.9KW"
+    },
+    "isHot": false,
+    "description": "Commercial 6 Trays Proofer SH-6D-B"
   }
 ]

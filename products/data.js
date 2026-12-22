@@ -540,5 +540,40 @@ var PRODUCTS = [
         "category": "electric-fryer",
         "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V",
         "image": "/products/product_images/img_1797955013043.webp"
+    },
+    {
+        "id": "proofer-kf-sh-16c",
+        "name": "Commercial 16 Trays Proofer SH-16C",
+        "category": "proofer",
+        "description": "Commercial 16 Trays Proofer SH-16C",
+        "image": "/products/product_images/img_1797951552815.webp"
+    },
+    {
+        "id": "proofer-kf-SH-32C",
+        "name": "Commercial 32 Trays Proofer SH-32C",
+        "category": "proofer",
+        "description": "Commercial 32 Trays Proofer SH-32C",
+        "image": "/products/product_images/img_1797953074629.webp"
+    },
+    {
+        "id": "proofer-kf-sh-6d",
+        "name": "Commercial 6 Trays Proofer SH-6D",
+        "category": "proofer",
+        "description": "Commercial 6 Trays Proofer SH-6D",
+        "image": "/products/product_images/img_1797953690711.webp"
+    },
+    {
+        "id": "proofer-SH-6D-A",
+        "name": "Commercial 6 Trays Proofer SH-6D-A",
+        "category": "proofer",
+        "description": "Commercial 6 Trays Proofer SH-6D-A",
+        "image": "/products/product_images/img_1797953912133.webp"
+    },
+    {
+        "id": "proofer-SH-6D-B",
+        "name": "Commercial 6 Trays Proofer SH-6D-B",
+        "category": "proofer",
+        "description": "Commercial 6 Trays Proofer SH-6D-B",
+        "image": "/products/product_images/img_1797954157941.webp"
     }
 ];
