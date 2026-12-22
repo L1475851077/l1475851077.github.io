@@ -560,6 +560,7 @@ var PRODUCTS = [
         "name": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
         "category": "combination-oven",
         "description": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
-        "image": "/products/product_images/img_1797846945953.webp"
+        "image": "/products/product_images/img_1797846945953.webp",
+        "isHot": true
     }
 ];
