@@ -277,5 +277,31 @@
     },
     "isHot": true,
     "description": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler"
+  },
+  {
+    "id": "coffee-machine-k302t",
+    "name": "Italian Semi-automatic Coffee Machine K302T",
+    "category": "coffee-machine",
+    "subtitle": "780×550×570mm · 220V/50Hz · 3.8kW",
+    "image": "/products/product_details/product_images/coffee-machine/img_1797924517551.webp",
+    "features": [
+      "Touch LCD display system for easy operation.",
+      "Intelligecnt automatic water circulation system.",
+      "Programming the dosage of coffee and water to meet the needs of people with different tastes.",
+      "Built-in 150W motor, silent Italian rotary pump.",
+      "Thick 304 stainless steel boiler.",
+      "Double display pressure and water pressure gauge.",
+      "Coffee extration thermostat to detect water temperature.",
+      "Overheat protection device."
+    ],
+    "specs": {
+      "Product Size": "780×550×570mm",
+      "Voltage": "220V/50Hz",
+      "Power": "3.8kW",
+      "Capacity": "11L",
+      "Net Weight": "56Kg"
+    },
+    "isHot": false,
+    "description": "780×550×570mm · 220V/50Hz · 3.8kW"
   }
 ]

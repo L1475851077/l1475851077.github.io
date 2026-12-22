@@ -562,5 +562,12 @@ var PRODUCTS = [
         "description": "20 layer combi-oven with 10.1 inch touch screen digital control With boiler",
         "image": "/products/product_images/img_1797914462388.webp",
         "isHot": true
+    },
+    {
+        "id": "coffee-machine-k302t",
+        "name": "Italian Semi-automatic Coffee Machine K302T",
+        "category": "coffee-machine",
+        "description": "780×550×570mm · 220V/50Hz · 3.8kW",
+        "image": "/products/product_details/product_images/coffee-machine/img_1797924517551.webp"
     }
 ];
