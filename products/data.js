@@ -505,5 +505,40 @@ var PRODUCTS = [
         "category": "coffee-machine",
         "description": "250×400×590mm · 220V/50Hz · 0.36kW",
         "image": "/products/product_images/img_1797936144538.webp"
+    },
+    {
+        "id": "electric-fryer-kf-81",
+        "name": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
+        "category": "electric-fryer",
+        "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
+        "image": "/products/product_images/img_1797955013043.webp"
+    },
+    {
+        "id": "electric-fryer-kf-82",
+        "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
+        "category": "electric-fryer",
+        "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
+        "image": "/products/product_images/img_1797955485775.webp"
+    },
+    {
+        "id": "electric-fryer-kf-81a",
+        "name": "6L Single Tank Commercial Restaurant Electric Fryer KF-81A",
+        "category": "electric-fryer",
+        "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-81A",
+        "image": "/products/product_images/img_1797957218722.webp"
+    },
+    {
+        "id": "electric-fryer-KF-82-A",
+        "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
+        "category": "electric-fryer",
+        "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
+        "image": "/products/product_images/img_1797957182378.webp"
+    },
+    {
+        "id": "electric-fryer-KF-131V",
+        "name": "L Single Tank Commercial Restaurant Electric Fryer KF-131V",
+        "category": "electric-fryer",
+        "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V",
+        "image": "/products/product_images/img_1797955013043.webp"
     }
 ];

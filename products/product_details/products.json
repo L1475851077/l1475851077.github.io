@@ -548,5 +548,115 @@
     },
     "isHot": false,
     "description": "250×400×590mm · 220V/50Hz · 0.36kW"
+  },
+  {
+    "id": "electric-fryer-kf-81",
+    "name": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
+    "category": "electric-fryer",
+    "subtitle": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
+    "image": "/products/product_images/img_1797955013043.webp",
+    "features": [
+      "This Single-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens."
+    ],
+    "specs": {
+      "Model": "KF-81",
+      "Product Size": "435×282×290mm",
+      "Voltage": "110V/220V/50Hz/60Hz",
+      "Power": "2.5KW",
+      "Capacity": "6L",
+      "Temperature": "50-200°C"
+    },
+    "isHot": false,
+    "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-81"
+  },
+  {
+    "id": "electric-fryer-kf-82",
+    "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
+    "category": "electric-fryer",
+    "subtitle": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
+    "image": "/products/product_images/img_1797955485775.webp",
+    "features": [
+      "This double-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens."
+    ],
+    "specs": {
+      "Model": "KF-82",
+      "Product Size": "555×435×290mm",
+      "Voltage": "110V/220V/50Hz/60Hz",
+      "Power": "2.5kW+2.5kW",
+      "Temperature": "50-200℃",
+      "Capacity": "6L+6L"
+    },
+    "isHot": false,
+    "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82"
+  },
+  {
+    "id": "electric-fryer-kf-81a",
+    "name": "6L Single Tank Commercial Restaurant Electric Fryer KF-81A",
+    "category": "electric-fryer",
+    "subtitle": "6L Single Tank Commercial Restaurant Electric Fryer KF-81A",
+    "image": "/products/product_images/img_1797957218722.webp",
+    "features": [
+      "This Single-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens."
+    ],
+    "specs": {
+      "Model": "KF-81A",
+      "Product Size": "275×420×300mm",
+      "Voltage": "110V/220V/50Hz/60Hz",
+      "Power": "2.5kW",
+      "Temperature": "50-200℃",
+      "Capacity": "6L"
+    },
+    "isHot": false,
+    "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-81A"
+  },
+  {
+    "id": "electric-fryer-KF-82-A",
+    "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
+    "category": "electric-fryer",
+    "subtitle": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
+    "image": "/products/product_images/img_1797957182378.webp",
+    "features": [
+      "This double-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens."
+    ],
+    "specs": {
+      "Model": "KF-82-A",
+      "Product Size": "550×420×300mm",
+      "Voltage": "110V/220V/50Hz/60Hz",
+      "Power": "2.5kW+2.5kW",
+      "Temperature": "50-200℃",
+      "Capacity": "6L+6L"
+    },
+    "isHot": false,
+    "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A"
+  },
+  {
+    "id": "electric-fryer-KF-131V",
+    "name": "L Single Tank Commercial Restaurant Electric Fryer KF-131V",
+    "category": "electric-fryer",
+    "subtitle": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V",
+    "image": "/products/product_details/product_images/electric-fryer/img_1797957099725.webp",
+    "features": [
+      "This Single-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens."
+    ],
+    "specs": {
+      "Model": "KF-131V",
+      "Product Size": "435×282×290mm",
+      "Voltage": "110V/220V/50Hz/60Hz",
+      "Power": "2.5KW",
+      "Capacity": "6L",
+      "Temperature": "50-200°C"
+    },
+    "isHot": false,
+    "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V"
   }
 ]
