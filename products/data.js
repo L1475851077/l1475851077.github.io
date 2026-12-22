@@ -511,7 +511,7 @@ var PRODUCTS = [
         "name": "Italian Semi-automatic Coffee Machine K102T",
         "category": "coffee-machine",
         "description": "500×530×515mm · 220V/50Hz · 3.8kW",
-        "image": "/products/product_details/product_images/coffee-machine/img_1797924520419.webp"
+        "image": "/products/product_images/img_1797935461286.webp"
     },
     {
         "id": "coffee-machine-k101t",

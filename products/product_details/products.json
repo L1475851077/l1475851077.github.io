@@ -472,7 +472,7 @@
     "name": "Italian Semi-automatic Coffee Machine K102T",
     "category": "coffee-machine",
     "subtitle": "500×530×515mm · 220V/50Hz · 3.8kW",
-    "image": "/products/product_details/product_images/coffee-machine/img_1797924520419.webp",
+    "image": "/products/product_images/img_1797935461286.webp",
     "features": [
       "Intelligecnt automatic water circulation system.",
       "Programming the dosage of coffee and water to meet the needs of people with different tastes.",
@@ -484,6 +484,7 @@
       "Two machine's groupheads."
     ],
     "specs": {
+      "Model": "New_K102T",
       "Product Size": "500×530×515mm",
       "Voltage": "220V/50Hz",
       "Power": "3.8kW",
