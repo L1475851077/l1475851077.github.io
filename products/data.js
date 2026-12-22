@@ -524,7 +524,8 @@ var PRODUCTS = [
         "name": "10 layer combi-oven with manual control With boiler",
         "category": "combination-oven",
         "description": "10 layer combi-oven with manual control With boiler",
-        "image": "/products/product_images/img_1797846045863.webp"
+        "image": "/products/product_images/img_1797846045863.webp",
+        "isHot": true
     },
     {
         "id": "combination-oven-EOA-101-AC",
