@@ -70,7 +70,8 @@ body.noir-detail main.product-detail {
   background: var(--noir-gold);
 }
 .product-image-frame {
-  background: #F4F3EF;
+  position: relative;
+  background: #FFFFFF;
   border-radius: 3px;
   overflow: hidden;
   aspect-ratio: 4 / 3.4;
@@ -78,6 +79,9 @@ body.noir-detail main.product-detail {
   align-items: center;
   justify-content: center;
   padding: 16px;
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-select: none;
 }
 .product-images img {
   width: 100%;
@@ -86,9 +90,133 @@ body.noir-detail main.product-detail {
   object-fit: contain;
   border: none;
   border-radius: 0;
-  transition: transform 0.6s cubic-bezier(.22,.61,.36,1);
+  pointer-events: none;
 }
-.product-images:hover img { transform: scale(1.03); }
+
+/* 详情主图高清放大镜镜片 */
+.zoom-lens {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 184px;
+  height: 184px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  background-repeat: no-repeat;
+  border: 2px solid var(--noir-gold);
+  box-shadow:
+    0 16px 38px rgba(0, 0, 0, 0.36),
+    0 0 0 1px rgba(255, 255, 255, 0.72),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    inset 0 10px 20px rgba(255, 255, 255, 0.22);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.16s ease, transform 0.16s ease;
+  z-index: 8;
+  will-change: left, top, background-position, opacity;
+}
+.zoom-lens.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* 右下角轻量化放大镜提示胶囊 */
+.zoom-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgba(11, 12, 15, 0.72);
+  border: 1px solid rgba(200, 164, 93, 0.42);
+  color: #F4F4F6;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  pointer-events: none;
+  z-index: 6;
+  transition: opacity 0.2s ease;
+}
+.zoom-hint svg {
+  width: 13px;
+  height: 13px;
+  color: var(--noir-gold);
+  flex: none;
+}
+.product-image-frame.zoom-active .zoom-hint {
+  opacity: 0;
+}
+
+/* 点击查看大图灯箱（桌面与移动端通用） */
+.zoom-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: rgba(6, 7, 10, 0.88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+.zoom-lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.zoom-lightbox-card {
+  position: relative;
+  max-width: min(92vw, 960px);
+  max-height: 88vh;
+  padding: 22px;
+  background: #FFFFFF;
+  border-radius: 6px;
+  border: 1px solid var(--noir-gold-line);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.zoom-lightbox-card img {
+  max-width: 100%;
+  max-height: calc(88vh - 44px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.zoom-lightbox-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--noir-gold-line);
+  background: #111318;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.zoom-lightbox-close:hover {
+  background: var(--noir-gold);
+  border-color: var(--noir-gold);
+  color: #0B0C0F;
+}
 
 /* ===== 同类推荐轮播 ===== */
 .related-products {
@@ -190,7 +318,7 @@ body.noir-detail main.product-detail {
   margin-bottom: 10px;
   padding: 4px;
   border-radius: 3px;
-  background-color: #F4F3EF;
+  background-color: #FFFFFF;
   user-select: none;
   position: relative;
   z-index: 2;
