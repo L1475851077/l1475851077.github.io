@@ -355,5 +355,31 @@
     },
     "isHot": false,
     "description": "780×550×570mm · 220V/50Hz · 3.8kW"
+  },
+  {
+    "id": "coffee-machine-k201t",
+    "name": "Italian Semi-automatic Coffee Machine K201T",
+    "category": "coffee-machine",
+    "subtitle": "490×550×570mm · 220V/50Hz · 2.5kW",
+    "image": "/products/product_details/product_images/coffee-machine/img_1797924518781.webp",
+    "features": [
+      "intelligecnt automatic water circulation system.",
+      "Programming the dosage of coffee and water to meet the needs of people with different tastes.",
+      "Built-in 150W motor, silent Italian rotary pump.",
+      "Thick 304 stainless steel boiler.",
+      "Double display pressure and water pressure gauge.",
+      "Coffee extration thermostat to detect water temperature.",
+      "Overheat protection device.",
+      "One machine's groupheads."
+    ],
+    "specs": {
+      "Product Size": "490×550×570mm",
+      "Voltage": "220V/50Hz",
+      "Power": "2.5kW",
+      "Capacity": "6L",
+      "Net Weight": "36Kg"
+    },
+    "isHot": false,
+    "description": "490×550×570mm · 220V/50Hz · 2.5kW"
   }
 ]
