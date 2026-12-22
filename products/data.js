@@ -387,13 +387,6 @@ var PRODUCTS = [
         "image": "/products/product_details/product_images/fridge/img_1773138956328.jpg"
     },
     {
-        "id": "oven-o300",
-        "name": "3-Layer Electric Oven O-300",
-        "description": "Precise Temperature · Independent Control · For Bakeries",
-        "category": "oven",
-        "image": "../images/photo-冰箱.jpg"
-    },
-    {
         "id": "worktable-w500",
         "name": "Stainless Steel Worktable W-500",
         "description": "Thick Surface · Anti-Slip · Multi-Functional Rack",
