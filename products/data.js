@@ -552,7 +552,7 @@ var PRODUCTS = [
         "name": "20 layer combi-oven with manual control With boiler",
         "category": "combination-oven",
         "description": "20 layer combi-oven with manual control With boiler",
-        "image": "/products/product_images/img_1797846924032.webp",
+        "image": "/products/product_images/img_1797914423329.webp",
         "isHot": true
     },
     {
