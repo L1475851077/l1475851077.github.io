@@ -433,5 +433,31 @@
     },
     "isHot": false,
     "description": "490×550×570mm · 220V/50Hz · 2.5kW"
+  },
+  {
+    "id": "coffee-machine-k400a",
+    "name": "Italian Semi-automatic Coffee Machine K400A",
+    "category": "coffee-machine",
+    "subtitle": "390×550×570mm · 220V/50Hz · 2.5kW",
+    "image": "/products/product_details/product_images/coffee-machine/img_1797924520010.webp",
+    "features": [
+      "Intelligecnt automatic water circulation system.",
+      "Programming the dosage of coffee and water to meet the needs of people with different tastes.",
+      "Equipped with an imported vibration pump for professional extraction.",
+      "Thick '304 stainless steel boiler.",
+      "Double display pressure and water pressure gauge.",
+      "Coffee extration thermostat to detect water temperature.",
+      "Overheat protection device.",
+      "One machine's groupheads."
+    ],
+    "specs": {
+      "Product Size": "390×550×570mm",
+      "Voltage": "220V/50Hz",
+      "Power": "2.5kW",
+      "Capacity": "6L",
+      "Net Weight": "30Kg"
+    },
+    "isHot": false,
+    "description": "390×550×570mm · 220V/50Hz · 2.5kW"
   }
 ]
