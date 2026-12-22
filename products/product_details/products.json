@@ -391,7 +391,7 @@
     "name": "Italian Semi-automatic Coffee Machine K402T",
     "category": "coffee-machine",
     "subtitle": "780×550×570mm · 220V/50Hz · 3.8kW",
-    "image": "/products/product_details/product_images/coffee-machine/img_1797924519198.webp",
+    "image": "/products/product_images/img_1797934699421.webp",
     "features": [
       "Intelligecnt automatic water circulation system.",
       "Programming the dosage of coffee and water to meet the needs of people with different tastes.",
@@ -407,7 +407,8 @@
       "Voltage": "220V/50Hz",
       "Power": "3.8kW",
       "Capacity": "11L",
-      "Net Weight": "60Kg"
+      "Net Weight": "60Kg",
+      "Model": "K402T"
     },
     "isHot": false,
     "description": "780×550×570mm · 220V/50Hz · 3.8kW"
