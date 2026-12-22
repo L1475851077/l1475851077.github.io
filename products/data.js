@@ -25,26 +25,12 @@ var CATEGORIES = [
     },
     {
         "id": "fryer",
-        "name": "Fryer Series"
+        "name": "Fryer Series",
+        "parent": "cabinet"
     },
     {
         "id": "stainless",
         "name": "Stainless Steel Equipment"
-    },
-    {
-        "id": "cmr",
-        "name": "CMR Series",
-        "parent": "fryer"
-    },
-    {
-        "id": "amr",
-        "name": "AMR Series",
-        "parent": "fryer"
-    },
-    {
-        "id": "bmr",
-        "name": "BMR Series",
-        "parent": "fryer"
     },
     {
         "id": "bar-cooler",
