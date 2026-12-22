@@ -384,8 +384,7 @@ var PRODUCTS = [
         "name": "Commercial Double Door Fridge B-2000",
         "description": "304 Stainless Steel · Energy Saving · 3-Year Warranty",
         "category": "fridge",
-        "image": "/products/product_details/product_images/fridge/img_1773138956328.jpg",
-        "isHot": true
+        "image": "/products/product_details/product_images/fridge/img_1773138956328.jpg"
     },
     {
         "id": "oven-o300",
