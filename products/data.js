@@ -380,13 +380,6 @@ var CATEGORIES = [
 
 var PRODUCTS = [
     {
-        "id": "fridge-KF-0.5F-13F",
-        "name": "Commercial Upright Double Doors Freezer KF-0.5F-13F",
-        "description": "Flexible Design · Space Saving · Customizable",
-        "category": "fridge",
-        "image": "../images/fridge-KF-0.5F-2F.webp"
-    },
-    {
         "id": "combination-oven-EOA-61-CMP",
         "name": "6 layer combi-oven with manual control With boiler",
         "category": "combination-oven",
