@@ -551,7 +551,7 @@
     "name": "Electric Coffee Grinder KM900N",
     "category": "coffee-machine",
     "subtitle": "250×400×590mm · 220V/50Hz · 0.36kW",
-    "image": "/products/product_details/product_images/coffee-machine/img_1797924521607.webp",
+    "image": "/products/product_images/img_1797936144538.webp",
     "features": [
       "Italy importedD64mm grinding disc.",
       "Accurate quantitative coffee powder control.",
@@ -560,6 +560,7 @@
       "Built-in silent 250W motor."
     ],
     "specs": {
+      "Model": "K900M",
       "Product Size": "250×400×590mm",
       "Voltage": "220V/50Hz",
       "Power": "0.36kW",

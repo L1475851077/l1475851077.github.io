@@ -532,6 +532,6 @@ var PRODUCTS = [
         "name": "Electric Coffee Grinder KM900N",
         "category": "coffee-machine",
         "description": "250×400×590mm · 220V/50Hz · 0.36kW",
-        "image": "/products/product_details/product_images/coffee-machine/img_1797924521607.webp"
+        "image": "/products/product_images/img_1797936144538.webp"
     }
 ];
