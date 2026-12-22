@@ -380,13 +380,6 @@ var CATEGORIES = [
 
 var PRODUCTS = [
     {
-        "id": "fridge-b2000",
-        "name": "Commercial Double Door Fridge B-2000",
-        "description": "304 Stainless Steel · Energy Saving · 3-Year Warranty",
-        "category": "fridge",
-        "image": "/products/product_details/product_images/fridge/img_1773138956328.jpg"
-    },
-    {
         "id": "fridge-KF-0.5F-13F",
         "name": "Commercial Upright Double Doors Freezer KF-0.5F-13F",
         "description": "Flexible Design · Space Saving · Customizable",
