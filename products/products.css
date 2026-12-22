@@ -271,13 +271,13 @@ main.products-page {
   font-weight: 600;
 }
 
-/* ===== 两级分类（手风琴）===== */
+/* ===== 多级分类（递归手风琴：一级 / 二级 / 三级…）===== */
 .category-list .cat-row {
   display: flex;
   align-items: center;
   gap: 4px;
 }
-.category-list .cat-row a { flex: 1; min-width: 0; }
+.category-list .cat-row > a { flex: 1; min-width: 0; }
 .category-list .cat-toggle {
   flex-shrink: 0;
   display: inline-flex;
@@ -303,7 +303,7 @@ main.products-page {
   transform: rotate(-90deg);
   transition: transform 0.2s ease;
 }
-.category-list .cat-group.expanded .cat-toggle svg {
+.category-list .cat-group.expanded > .cat-row > .cat-toggle svg {
   transform: rotate(0deg);
   color: var(--noir-gold);
 }
@@ -312,7 +312,7 @@ main.products-page {
   overflow: hidden;
   transition: height 0.28s ease;
 }
-.category-list .cat-group.expanded .sub-wrap { height: auto; }
+.category-list .cat-group.expanded > .sub-wrap { height: auto; }
 @media (prefers-reduced-motion: reduce) {
   .category-list .sub-wrap { transition: none; }
 }
@@ -334,6 +334,34 @@ main.products-page {
   border-left-color: rgba(200, 164, 93, 0.6);
 }
 .category-list .sub-list a.active {
+  color: var(--noir-gold);
+  background: var(--noir-gold-soft);
+  border-left: 2px solid var(--noir-gold);
+}
+
+/* 三级及更深子分类：轻缩进与紧凑字号，保持层次清晰 */
+.category-list .sub-list .cat-toggle {
+  width: 24px;
+  height: 24px;
+}
+.category-list .sub-list .cat-toggle svg {
+  width: 12px;
+  height: 12px;
+}
+.category-list .sub-list .sub-list {
+  padding: 3px 0 4px 12px;
+}
+.category-list .sub-list .sub-list a {
+  padding: 6px 10px 6px 12px;
+  font-size: 12.5px;
+  color: rgba(154, 159, 168, 0.88);
+  border-left-color: rgba(200, 164, 93, 0.24);
+}
+.category-list .sub-list .sub-list a:hover {
+  color: #fff;
+  border-left-color: rgba(200, 164, 93, 0.72);
+}
+.category-list .sub-list .sub-list a.active {
   color: var(--noir-gold);
   background: var(--noir-gold-soft);
   border-left: 2px solid var(--noir-gold);

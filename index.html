@@ -757,6 +757,13 @@
         code: 'KF-FRY // HIGH-BTU',
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>',
         desc: 'High-output CMR, AMR & BMR fryer series engineered for crisp texture, energy efficiency, and easy oil filtration.'
+      },
+      stainless: {
+        spec: 'Food-Grade SUS 304 · Welded Frame',
+        venue: 'Commercial Kitchens & Prep',
+        code: 'KF-STEEL // SUS304',
+        svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18"/><path d="M5 7v12"/><path d="M19 7v12"/><path d="M5 14h14"/><path d="M3 7l2-3h14l2 3"/></svg>',
+        desc: 'Reinforced stainless steel worktables, commercial sinks, shelving, trolleys, and buffet fixtures built for sanitary durability.'
       }
     };
 
@@ -802,8 +809,19 @@
           code: 'KF-LINE // PRO',
           desc: 'Engineered commercial catering equipment ready for factory-direct worldwide export.'
         };
-        const children = (data.categories || []).filter(c => c.parent === cat.id);
-        const ids = new Set([cat.id, ...children.map(c => c.id)]);
+        const allCats = data.categories || [];
+        const children = allCats.filter(c => c.parent === cat.id);
+        const ids = new Set([cat.id]);
+        let grew = true;
+        while (grew) {
+          grew = false;
+          allCats.forEach(c => {
+            if (c.parent && ids.has(c.parent) && !ids.has(c.id)) {
+              ids.add(c.id);
+              grew = true;
+            }
+          });
+        }
         const count = (data.products || []).filter(p => ids.has(p.category)).length;
         const num = String(idx + 1).padStart(2, '0');
 
@@ -813,9 +831,10 @@
         document.getElementById('monoDesc').textContent = meta.desc;
         document.getElementById('monoSpec').textContent = meta.spec;
         document.getElementById('monoVenue').textContent = meta.venue;
+        const modelLabel = count > 0 ? (count + (count === 1 ? ' Model Listed' : ' Models Listed')) : 'Factory Custom';
         document.getElementById('monoCount').textContent = children.length
-          ? children.map(c => c.name.replace(/\s+Series$/i, '')).join(' · ') + ' Series'
-          : (count > 0 ? count + (count === 1 ? ' Model Listed' : ' Models Listed') : 'Factory Custom Series');
+          ? `${children.length} Sub-Series · ${modelLabel}`
+          : modelLabel;
         document.getElementById('monoLink').href = 'products/index.html?cat=' + encodeURIComponent(cat.id);
 
         const visualEl = document.getElementById('monoVisual');

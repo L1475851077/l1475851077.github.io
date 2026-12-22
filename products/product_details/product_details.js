@@ -80,12 +80,21 @@ document.addEventListener('DOMContentLoaded', async () => {
     imgEl.src = displayImage;
     imgEl.alt = displayName;
 
-    // === 解析分类全链名称（以 data.js 列表侧分类为准） ===
+    // === 解析分类全链名称（支持任意多级分类：一级 · 二级 · 三级…，以 data.js 列表侧分类为准） ===
     const recCategory = (merged && merged.category) || (detail && detail.category) || 'all';
     const cats = Array.isArray(data.categories) ? data.categories : (window.CATEGORIES || []);
-    const catObj = cats.find(c => c.id === recCategory);
-    const parentCat = catObj && catObj.parent ? cats.find(c => c.id === catObj.parent) : null;
-    const catDisplayName = catObj ? (parentCat ? `${parentCat.name} · ${catObj.name}` : catObj.name) : '';
+    const catChain = [];
+    {
+        const visited = new Set();
+        let cur = cats.find(c => c.id === recCategory);
+        while (cur && !visited.has(cur.id)) {
+            visited.add(cur.id);
+            catChain.unshift(cur);
+            cur = cur.parent ? cats.find(c => c.id === cur.parent) : null;
+        }
+    }
+    const catObj = catChain.length ? catChain[catChain.length - 1] : null;
+    const catDisplayName = catChain.map(c => c.name).join(' · ');
 
     // === 动态注入 schema.org/Product JSON-LD 结构化数据（利于搜索引擎收录型号）===
     const oldSchema = document.getElementById('productJsonLd');
@@ -168,24 +177,41 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
     }
 
-    // === 动态更新面包屑、顶部系列 Kicker 与返回目录按钮 ===
+    // === 动态更新多级面包屑、顶部系列 Kicker 与返回目录按钮 ===
     const crumbName = document.getElementById('crumbProductName');
     if (crumbName) crumbName.textContent = displayName;
     const catTagEl = document.getElementById('productCategoryTag');
     if (catTagEl && catDisplayName) {
         catTagEl.textContent = `${catDisplayName} · Factory Direct`;
     }
-    if (catDisplayName && recCategory !== 'all') {
+    if (catChain.length && recCategory !== 'all') {
         const sep = document.getElementById('crumbCatSep');
         const link = document.getElementById('crumbCatLink');
-        if (sep) sep.style.display = '';
-        if (link) {
+        if (sep && link && link.parentElement) {
+            const nav = link.parentElement;
+            nav.querySelectorAll('.crumb-dyn').forEach(el => el.remove());
+            // 第一级复用原有 #crumbCatSep / #crumbCatLink，后续层级动态追加可点击链接
+            sep.style.display = '';
             link.style.display = '';
-            link.textContent = catDisplayName;
-            link.href = `../index.html?cat=${encodeURIComponent(recCategory)}`;
+            link.textContent = catChain[0].name;
+            link.href = `../index.html?cat=${encodeURIComponent(catChain[0].id)}`;
+            let anchor = link;
+            for (let i = 1; i < catChain.length; i++) {
+                const c = catChain[i];
+                const s = document.createElement('span');
+                s.className = 'crumb-sep crumb-dyn';
+                s.textContent = '/';
+                const a = document.createElement('a');
+                a.className = 'crumb-dyn';
+                a.textContent = c.name;
+                a.href = `../index.html?cat=${encodeURIComponent(c.id)}`;
+                anchor.insertAdjacentElement('afterend', s);
+                s.insertAdjacentElement('afterend', a);
+                anchor = a;
+            }
         }
         const backBtn = document.getElementById('backToCatalogBtn');
-        if (backBtn) {
+        if (backBtn && catObj) {
             backBtn.href = `../index.html?cat=${encodeURIComponent(recCategory)}`;
             backBtn.textContent = `← Back to ${catObj.name}`;
         }

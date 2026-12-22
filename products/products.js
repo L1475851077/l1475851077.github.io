@@ -21,19 +21,34 @@ let searchTerm = '';
 // 手风琴状态：子分类面板已展开的大分类 id 集合
 const expandedCategories = new Set();
 
-// ===== 两级分类工具 =====
-// 大分类（含 all 伪分类；有 parent 字段的视为子分类）
+// ===== 多级分类工具（支持任意深度：一级 / 二级 / 三级…） =====
+// 顶级分类（含 all 伪分类；无 parent 字段的视为一级分类）
 function parentCategories() {
     return CATEGORIES_DATA.filter(cat => !cat.parent);
 }
 
-// 某大分类下的直属子分类
+// 某分类下的直属子分类
 function childCategories(parentId) {
     return CATEGORIES_DATA.filter(cat => cat.parent === parentId);
 }
 
-// 分类 id → 自身 + 全部子孙 id 集合。选中大分类时命中整个子树，
-// 这样挂在子分类上和仍挂在大分类上的商品都能被一起筛出
+// 分类 id → 祖先数组（从顶级到直属父级，不含自身；带防环保护）
+function categoryAncestors(id) {
+    const ancestors = [];
+    const visited = new Set([id]);
+    let cur = CATEGORIES_DATA.find(c => c.id === id);
+    while (cur && cur.parent && !visited.has(cur.parent)) {
+        visited.add(cur.parent);
+        const parent = CATEGORIES_DATA.find(c => c.id === cur.parent);
+        if (!parent) break;
+        ancestors.unshift(parent);
+        cur = parent;
+    }
+    return ancestors;
+}
+
+// 分类 id → 自身 + 全部子孙 id 集合。选中父分类时命中整个子树，
+// 这样挂在子孙分类上和仍挂在父分类上的商品都能被一起筛出
 function categorySubtree(id) {
     const ids = new Set([id]);
     let grew = true;
@@ -49,59 +64,69 @@ function categorySubtree(id) {
     return ids;
 }
 
-// 分类 id → 全链展示名（子分类显示 "大分类 · 子分类"）
+// 分类 id → 完整层级展示名（如 "Kitchen Equipment · Fryer Series · Electric Fryer"）
 function categoryChainName(id) {
     const cat = CATEGORIES_DATA.find(c => c.id === id);
     if (!cat) return '';
-    const parent = cat.parent ? CATEGORIES_DATA.find(c => c.id === cat.parent) : null;
-    return parent ? parent.name + ' · ' + cat.name : cat.name;
+    return [...categoryAncestors(id), cat].map(c => c.name).join(' · ');
 }
 
-// 统计某分类（含子孙分类）下的商品数量
+// 统计某分类（含所有子孙分类）下的商品数量
 function categoryCount(id) {
     if (id === 'all') return PRODUCTS_DATA.length;
     const ids = categorySubtree(id);
     return PRODUCTS_DATA.filter(p => ids.has(p.category)).length;
 }
 
-// ===== 渲染分类列表（两级手风琴 + 型号数角标） =====
+// ===== 递归渲染分类节点（任意多级手风琴 + 型号数角标） =====
+function renderCategoryNode(cat, depth, visited) {
+    if (!cat || visited.has(cat.id)) return '';
+    const nextVisited = new Set(visited);
+    nextVisited.add(cat.id);
+
+    const children = childCategories(cat.id);
+    const count = categoryCount(cat.id);
+    const activeCls = cat.id === currentCategory ? 'active' : '';
+
+    if (!children.length) {
+        return `<li class="cat-leaf cat-depth-${depth}"><a href="#" data-id="${escapeHtml(cat.id)}" class="${activeCls}"><span>${escapeHtml(cat.name)}</span><span class="cat-count">${count}</span></a></li>`;
+    }
+
+    const expanded = expandedCategories.has(cat.id);
+    return `
+        <li class="cat-group cat-depth-${depth}${expanded ? ' expanded' : ''}" data-group="${escapeHtml(cat.id)}">
+            <div class="cat-row">
+                <a href="#" data-id="${escapeHtml(cat.id)}" class="${activeCls}"><span>${escapeHtml(cat.name)}</span><span class="cat-count">${count}</span></a>
+                <button type="button" class="cat-toggle" data-toggle="${escapeHtml(cat.id)}" aria-expanded="${expanded}" aria-label="Toggle ${escapeHtml(cat.name)} subcategories">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+            </div>
+            <div class="sub-wrap">
+                <ul class="sub-list sub-depth-${depth + 1}">
+                    ${children.map(child => renderCategoryNode(child, depth + 1, nextVisited)).join('')}
+                </ul>
+            </div>
+        </li>
+    `;
+}
+
 function renderCategories() {
     const categoryList = document.getElementById('categoryList');
     if (!categoryList) return;
-
-    categoryList.innerHTML = parentCategories().map(cat => {
-        const children = childCategories(cat.id);
-        const expanded = children.length > 0 && expandedCategories.has(cat.id);
-        const count = categoryCount(cat.id);
-        return `
-            <li class="cat-group${expanded ? ' expanded' : ''}">
-                <div class="cat-row">
-                    <a href="#" data-id="${escapeHtml(cat.id)}" class="${cat.id === currentCategory ? 'active' : ''}"><span>${escapeHtml(cat.name)}</span><span class="cat-count">${count}</span></a>
-                    ${children.length ? `
-                    <button type="button" class="cat-toggle" data-toggle="${escapeHtml(cat.id)}" aria-expanded="${expanded}" aria-label="Toggle ${escapeHtml(cat.name)} subcategories">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-                    </button>` : ''}
-                </div>
-                ${children.length ? `
-                <div class="sub-wrap">
-                    <ul class="sub-list">
-                        ${children.map(child => `
-                        <li><a href="#" data-id="${escapeHtml(child.id)}" class="${child.id === currentCategory ? 'active' : ''}"><span>${escapeHtml(child.name)}</span><span class="cat-count">${categoryCount(child.id)}</span></a></li>`).join('')}
-                    </ul>
-                </div>` : ''}
-            </li>
-        `;
-    }).join('');
+    categoryList.innerHTML = parentCategories()
+        .map(cat => renderCategoryNode(cat, 1, new Set()))
+        .join('');
 }
 
 // 原地同步分类区的展开态与高亮（不重建 DOM，sub-wrap 的 CSS 高度过渡才能生效）
 function syncCategoryListState() {
     const categoryList = document.getElementById('categoryList');
     if (!categoryList) return;
-    categoryList.querySelectorAll('.cat-group').forEach(li => {
-        const toggle = li.querySelector('.cat-toggle');
-        const expanded = !!toggle && expandedCategories.has(toggle.dataset.toggle);
+    categoryList.querySelectorAll('.cat-group[data-group]').forEach(li => {
+        const id = li.dataset.group;
+        const expanded = expandedCategories.has(id);
         li.classList.toggle('expanded', expanded);
+        const toggle = li.querySelector(':scope > .cat-row > .cat-toggle');
         if (toggle) toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
     });
     categoryList.querySelectorAll('a[data-id]').forEach(a => {
@@ -109,15 +134,14 @@ function syncCategoryListState() {
     });
 }
 
-// ===== 分类选择：重置页码、联动展开面板、同步 URL =====
+// ===== 分类选择：重置页码、联动展开祖先与子面板、同步 URL =====
 function selectCategory(id) {
     currentCategory = id;
     currentPage = 1;
-    const cat = CATEGORIES_DATA.find(c => c.id === id);
-    if (cat && cat.parent) {
-        expandedCategories.add(cat.parent); // 选中子分类时展开其大分类
-    } else if (cat && childCategories(id).length) {
-        // 点大分类本身：切换展开/收起（再点一下已展开的就收起）
+    // 选中任意深度的子分类时，确保其所有祖先分类均处于展开状态
+    categoryAncestors(id).forEach(ancestor => expandedCategories.add(ancestor.id));
+    // 点击自身有子分类的节点（无论一级还是二级）：切换展开/收起其直属子分类
+    if (childCategories(id).length) {
         if (expandedCategories.has(id)) expandedCategories.delete(id);
         else expandedCategories.add(id);
     }
@@ -146,8 +170,7 @@ function restoreCategoryFromUrl() {
     }
     if (!catId || !CATEGORIES_DATA.some(c => c.id === catId)) return;
     currentCategory = catId;
-    const cat = CATEGORIES_DATA.find(c => c.id === catId);
-    if (cat && cat.parent) expandedCategories.add(cat.parent);
+    categoryAncestors(catId).forEach(ancestor => expandedCategories.add(ancestor.id));
     if (childCategories(catId).length) expandedCategories.add(catId);
 }
 
