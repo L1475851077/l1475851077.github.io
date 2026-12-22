@@ -391,8 +391,7 @@ var PRODUCTS = [
         "name": "3-Layer Electric Oven O-300",
         "description": "Precise Temperature · Independent Control · For Bakeries",
         "category": "oven",
-        "image": "../images/photo-冰箱.jpg",
-        "isHot": true
+        "image": "../images/photo-冰箱.jpg"
     },
     {
         "id": "worktable-w500",
