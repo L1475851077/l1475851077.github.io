@@ -597,5 +597,12 @@ var PRODUCTS = [
         "category": "coffee-machine",
         "description": "780×550×570mm · 220V/50Hz · 3.8kW",
         "image": "/products/product_details/product_images/coffee-machine/img_1797924519198.webp"
+    },
+    {
+        "id": "coffee-machine-k401t",
+        "name": "Italian Semi-automatic Coffee Machine K401T",
+        "category": "coffee-machine",
+        "description": "490×550×570mm · 220V/50Hz · 2.5kW",
+        "image": "/products/product_details/product_images/coffee-machine/img_1797924519603.webp"
     }
 ];
