@@ -283,7 +283,7 @@
     "name": "Italian Semi-automatic Coffee Machine K302T",
     "category": "coffee-machine",
     "subtitle": "780×550×570mm · 220V/50Hz · 3.8kW",
-    "image": "/products/product_details/product_images/coffee-machine/img_1797924517551.webp",
+    "image": "/products/product_images/img_1797932946547.webp",
     "features": [
       "Touch LCD display system for easy operation.",
       "Intelligecnt automatic water circulation system.",
@@ -295,6 +295,7 @@
       "Overheat protection device."
     ],
     "specs": {
+      "Model": "K302T",
       "Product Size": "780×550×570mm",
       "Voltage": "220V/50Hz",
       "Power": "3.8kW",
