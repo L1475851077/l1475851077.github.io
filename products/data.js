@@ -406,8 +406,7 @@ var PRODUCTS = [
         "name": "6 layer combi-oven with 10.1 inch touch screen digital control With boiler",
         "category": "combination-oven",
         "description": "6 layer combi-oven with 10.1 inch touch screen digital control With boiler",
-        "image": "/products/product_images/img_1797914898719.webp",
-        "isHot": true
+        "image": "/products/product_images/img_1797914898719.webp"
     },
     {
         "id": "combination-oven-EOA-101-CMP",
