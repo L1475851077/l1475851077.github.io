@@ -511,5 +511,30 @@
     },
     "isHot": false,
     "description": "355×530×515mm · 220V/50Hz · 2.5kW"
+  },
+  {
+    "id": "coffee-machine-km700b",
+    "name": "Electric Coffee Grinder KM700B",
+    "category": "coffee-machine",
+    "subtitle": "400×275×570mm · 220V/50Hz · 0.36kW",
+    "image": "/products/product_details/product_images/coffee-machine/img_1797924521224.webp",
+    "features": [
+      "Italy imported74mm grinding disc.",
+      "Accurate quantitative coffee powder control.",
+      "Easily control Espresso.",
+      "All aluminum body.",
+      "Built-in silent 360W motor."
+    ],
+    "specs": {
+      "Product Size": "400×275×570mm",
+      "Voltage": "220V/50Hz",
+      "Power": "0.36kW",
+      "Capacity": "1.5L",
+      "Burr Diameter": "74mm",
+      "Motor Speed": "3000r/min",
+      "Net Weight": "13.5Kg"
+    },
+    "isHot": false,
+    "description": "400×275×570mm · 220V/50Hz · 0.36kW"
   }
 ]
