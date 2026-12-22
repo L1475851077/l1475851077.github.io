@@ -384,8 +384,7 @@ var PRODUCTS = [
         "name": "6 layer combi-oven with manual control With boiler",
         "category": "combination-oven",
         "description": "6 layer combi-oven with manual control With boiler",
-        "image": "/products/product_images/img_1797914948991.webp",
-        "isHot": true
+        "image": "/products/product_images/img_1797914948991.webp"
     },
     {
         "id": "combination-oven-EOA-61-AC",
