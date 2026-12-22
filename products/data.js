@@ -536,7 +536,7 @@ var PRODUCTS = [
         "name": "20 layer -40 1/1 pan combi-oven with manual control With boiler",
         "category": "combination-oven",
         "description": "20 layer -40 1/1 pan combi-oven with manual control With boiler",
-        "image": "/products/product_images/img_1797842196466.webp",
+        "image": "/products/product_images/img_1797914397177.webp",
         "isHot": true
     },
     {
