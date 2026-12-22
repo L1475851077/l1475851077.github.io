@@ -398,8 +398,7 @@ var PRODUCTS = [
         "name": "Stainless Steel Worktable W-500",
         "description": "Thick Surface · Anti-Slip · Multi-Functional Rack",
         "category": "worktable",
-        "image": "../images/photo-冰箱.jpg",
-        "isHot": true
+        "image": "../images/photo-冰箱.jpg"
     },
     {
         "id": "dishwasher-d800",
