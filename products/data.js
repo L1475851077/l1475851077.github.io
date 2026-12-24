@@ -599,7 +599,7 @@ var PRODUCTS = [
         "name": "Single Plate Heart Shap Waffle Maker KF-1F",
         "category": "waffle-maker",
         "description": "Single plate waffle maker · 50-300°C control · 2kW power",
-        "image": "/products/product_images/img_1798128502383.webp"
+        "image": "/products/product_images/img_1798128636924.webp"
     },
     {
         "id": "waffle-maker-kf-qq-11",
