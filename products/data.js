@@ -689,7 +689,7 @@ var PRODUCTS = [
         "id": "other-kf-75a",
         "name": "Marinated Machine KF-75A",
         "category": "other",
-        "description": "700×450×1000mm · 220V/50Hz · 1.2kW",
+        "description": "40L drum marinator · Digital control panel · Stainless steel body",
         "image": "/products/product_details/product_images/other/img_1798095404602.webp"
     },
     {

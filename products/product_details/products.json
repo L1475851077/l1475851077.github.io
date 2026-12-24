@@ -1119,9 +1119,15 @@
     "id": "other-kf-75a",
     "name": "Marinated Machine KF-75A",
     "category": "other",
-    "subtitle": "700×450×1000mm · 220V/50Hz · 1.2kW",
+    "subtitle": "KF-75A marinating machine with 40L capacity for up to 25kg of meat",
     "image": "/products/product_details/product_images/other/img_1798095404602.webp",
-    "features": [],
+    "features": [
+      "40L rotating drum holds up to 25kg of meat for even marination",
+      "Stainless steel drum and tube bracket for durability and hygiene",
+      "Digital control panel with LED display for easy operation",
+      "1.2kW motor runs on 220V/50Hz power supply",
+      "Removable white drip tray collects excess marinade"
+    ],
     "specs": {
       "MODEL": "KF-75A",
       "Product Size": "700×450×1000mm",
@@ -1130,7 +1136,7 @@
       "Capacity": "40L(25kg Meat)"
     },
     "isHot": false,
-    "description": "700×450×1000mm · 220V/50Hz · 1.2kW"
+    "description": "40L drum marinator · Digital control panel · Stainless steel body"
   },
   {
     "id": "other-kf-71a",
