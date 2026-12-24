@@ -567,11 +567,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798095822337.webp"
     },
     {
-        "id": "other-kf-812a",
+        "id": "griddle-kf-812a",
         "name": "Contact Grill (Double Side Groove) KF-812A",
         "category": "griddle",
         "description": "Double-side groove plates · 50-300°C adjustable · 2.2kW",
-        "image": "/products/product_details/product_images/griddle/img_1798095396021.webp"
+        "image": "/products/product_images/img_1798128199750.webp"
     },
     {
         "id": "other-kf-812b",
