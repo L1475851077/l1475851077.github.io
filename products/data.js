@@ -730,7 +730,7 @@ var PRODUCTS = [
         "name": "Single Tank Electrci Fryer with Computer Panel KF-26C",
         "category": "electric-fryer",
         "description": "Single tank electric fryer · 24L capacity · Computer control panel",
-        "image": "/products/product_details/product_images/fryer/img_1798095407102.webp"
+        "image": "/products/product_images/img_1798131229802.webp"
     },
     {
         "id": "proofer-kf-sh-16c",
