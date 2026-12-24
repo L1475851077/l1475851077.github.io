@@ -626,7 +626,7 @@ var PRODUCTS = [
         "id": "other-kf-10a-d",
         "name": "4 Pieces Waffle Maker KF-10A-D",
         "category": "waffle-maker",
-        "description": "300×430×240 mm · 220V/50Hz · 2kW",
+        "description": "4-Square Waffle Maker · 50-300°C Adjustable · 2kW Stainless Body",
         "image": "/products/product_details/product_images/waffle-maker/img_1798095399946.webp"
     },
     {
