@@ -602,11 +602,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128502383.webp"
     },
     {
-        "id": "other-kf-qq-11",
+        "id": "waffle-maker-kf-qq-11",
         "name": "Single Plate Egg Waffle Maker KF-QQ-11",
         "category": "waffle-maker",
         "description": "Non-stick plates · 50-300°C control · 1.4kW power",
-        "image": "/products/product_details/product_images/waffle-maker/img_1798095398443.webp"
+        "image": "/products/product_images/img_1798128537542.webp"
     },
     {
         "id": "other-kf-1e",
