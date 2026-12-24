@@ -937,9 +937,15 @@
     "id": "other-kf-802",
     "name": "Popcorn Machine KF-802",
     "category": "snack-machine",
-    "subtitle": "540×400×605mm · 220V/50Hz · 1.3kW",
+    "subtitle": "Red canopy popcorn maker for cinema, fair, party and snack bar service",
     "image": "/products/product_details/product_images/snack-machine/img_1798095400442.webp",
-    "features": [],
+    "features": [
+      "Stainless steel kettle and tray with aluminum frame structure",
+      "Clear glass panels on all sides for visible product display",
+      "1.3kW power, 220V/50Hz, compact 540x400x605mm body",
+      "15kg net weight for stable countertop placement",
+      "Suitable for cinema, fair, party and snack bar service"
+    ],
     "specs": {
       "MODEL": "KF-802",
       "Product Size": "540×400×605mm",
@@ -948,7 +954,7 @@
       "Net Weight": "15kg"
     },
     "isHot": false,
-    "description": "540×400×605mm · 220V/50Hz · 1.3kW"
+    "description": "Compact popcorn machine · Stainless kettle · Clear glass display"
   },
   {
     "id": "other-kf-eb11",

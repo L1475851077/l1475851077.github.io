@@ -633,7 +633,7 @@ var PRODUCTS = [
         "id": "other-kf-802",
         "name": "Popcorn Machine KF-802",
         "category": "snack-machine",
-        "description": "540×400×605mm · 220V/50Hz · 1.3kW",
+        "description": "Compact popcorn machine · Stainless kettle · Clear glass display",
         "image": "/products/product_details/product_images/snack-machine/img_1798095400442.webp"
     },
     {
