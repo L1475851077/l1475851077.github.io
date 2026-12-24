@@ -782,10 +782,10 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798089121926.webp"
     },
     {
-        "id": "fryer-kf-82a",
+        "id": "electric-fryer-kf-82a",
         "name": "Countertop Electric Fryer KF-82A",
-        "category": "fryer",
-        "description": "550×420×300mm · 220V/50Hz · 2.5kW+2.5kW",
-        "image": "/products/product_details/product_images/fryer/img_1798095395046.webp"
+        "category": "electric-fryer",
+        "description": "Dual-Tank Countertop Electric Fryer · 6L+6L · 50-200°C Control",
+        "image": "/products/product_images/img_1798131450340.webp"
     }
 ];

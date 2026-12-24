@@ -1394,13 +1394,17 @@
     "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V"
   },
   {
-    "id": "fryer-kf-82a",
+    "id": "electric-fryer-kf-82a",
     "name": "Countertop Electric Fryer KF-82A",
-    "category": "fryer",
-    "subtitle": "550×420×300mm · 220V/50Hz · 2.5kW+2.5kW",
-    "image": "/products/product_details/product_images/fryer/img_1798095395046.webp",
+    "category": "electric-fryer",
+    "subtitle": "Dual-tank countertop electric fryer, independent temperature control, stainless steel body",
+    "image": "/products/product_images/img_1798131450340.webp",
     "features": [
-      "With 2 Tank 2 Baskets"
+      "Stainless steel countertop body with flat top design and two separate frying tanks",
+      "6L capacity per tank, 2.5kW heating power, 220V/50Hz",
+      "Adjustable temperature from 50-200°C with an independent control knob for each tank",
+      "Control panel with power and heating indicator lights for easy monitoring",
+      "Compact 550×420×300mm size, ideal for small kitchen countertops"
     ],
     "specs": {
       "MODEL": "KF-82A",
@@ -1411,6 +1415,6 @@
       "Temperature": "50-200°C"
     },
     "isHot": false,
-    "description": "550×420×300mm · 220V/50Hz · 2.5kW+2.5kW"
+    "description": "Dual-Tank Countertop Electric Fryer · 6L+6L · 50-200°C Control"
   }
 ]
