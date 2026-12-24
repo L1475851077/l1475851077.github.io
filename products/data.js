@@ -581,7 +581,7 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128313850.webp"
     },
     {
-        "id": "other-kf-813a",
+        "id": "griddle-kf-813a",
         "name": "Double Plates Grill (Double Size Groove) KF-813A",
         "category": "griddle",
         "description": "Dual ridged grill plates · Flat griddle zone · 50-300°C control",
