@@ -518,7 +518,7 @@ var PRODUCTS = [
         "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
         "category": "electric-fryer",
         "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
-        "image": "/products/product_images/img_1797955485775.webp"
+        "image": "/products/product_images/img_1798090078578.webp"
     },
     {
         "id": "electric-fryer-kf-81a",
@@ -582,5 +582,12 @@ var PRODUCTS = [
         "category": "electric-fryer",
         "description": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
         "image": "/products/product_images/img_1798088632860.webp"
+    },
+    {
+        "id": "electric-fryer-kf-8l-2",
+        "name": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
+        "category": "electric-fryer",
+        "description": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
+        "image": "/products/product_images/img_1798089905240.webp"
     }
 ];

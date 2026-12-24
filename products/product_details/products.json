@@ -576,7 +576,7 @@
     "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
     "category": "electric-fryer",
     "subtitle": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82",
-    "image": "/products/product_images/img_1797955485775.webp",
+    "image": "/products/product_images/img_1798090078578.webp",
     "features": [
       "This double-tank commercial unit helps you fry faster while keeping flavors separate.",
       "You get stable temperature control and efficient batch flow.",
@@ -782,5 +782,27 @@
     },
     "isHot": false,
     "description": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L"
+  },
+  {
+    "id": "electric-fryer-kf-8l-2",
+    "name": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
+    "category": "electric-fryer",
+    "subtitle": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
+    "image": "/products/product_images/img_1798089905240.webp",
+    "features": [
+      "This double-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens"
+    ],
+    "specs": {
+      "MODEL": "KF-8L-2",
+      "PRODUCT SIZE": "270×540×370mm",
+      "VOLTAGE": "110V/220V/50Hz/60Hz",
+      "POWER": "3.25kW+3.25kW",
+      "CAPACITY": "8L+8L",
+      "TEMPERATURE": "50-200℃"
+    },
+    "isHot": false,
+    "description": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2"
   }
 ]
