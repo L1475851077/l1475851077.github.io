@@ -574,11 +574,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128199750.webp"
     },
     {
-        "id": "other-kf-812b",
+        "id": "griddle-kf-812b",
         "name": "Contact Grill (Top Groove+ Bottom Flat) KF-812B",
         "category": "griddle",
         "description": "Grooved top + flat bottom · 50-300°C control · 1.8kW",
-        "image": "/products/product_details/product_images/griddle/img_1798095396500.webp"
+        "image": "/products/product_images/img_1798128313850.webp"
     },
     {
         "id": "other-kf-813a",
