@@ -630,11 +630,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128852244.webp"
     },
     {
-        "id": "other-kf-802",
+        "id": "snack-machine-kf-802",
         "name": "Popcorn Machine KF-802",
         "category": "snack-machine",
         "description": "Compact popcorn machine · Stainless kettle · Clear glass display",
-        "image": "/products/product_details/product_images/snack-machine/img_1798095400442.webp"
+        "image": "/products/product_images/img_1798129053860.webp"
     },
     {
         "id": "other-kf-eb11",
