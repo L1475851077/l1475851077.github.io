@@ -619,7 +619,7 @@ var PRODUCTS = [
         "id": "other-kf-1d",
         "name": "Single Plate Cream Cone Maker KF-1D",
         "category": "other",
-        "description": "250×350×250mm · 220V/50Hz · 1.0kW",
+        "description": "Single plate cream cone maker · 50-300°C adjustable · 1.0kW",
         "image": "/products/product_details/product_images/other/img_1798095399435.webp"
     },
     {

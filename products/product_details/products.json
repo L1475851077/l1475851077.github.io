@@ -891,9 +891,15 @@
     "id": "other-kf-1d",
     "name": "Single Plate Cream Cone Maker KF-1D",
     "category": "other",
-    "subtitle": "250×350×250mm · 220V/50Hz · 1.0kW",
+    "subtitle": "Bake crisp cream cones with one hinged plate and dual knob controls",
     "image": "/products/product_details/product_images/other/img_1798095399435.webp",
-    "features": [],
+    "features": [
+      "Stainless steel body with hinged upper plate and spring handle",
+      "Adjustable temperature from 50 to 300°C via front knob",
+      "1.0kW power, 220V/50Hz for reliable cone baking",
+      "Compact 250x350x250mm footprint suits counter use",
+      "Dual knob control for temperature and baking time"
+    ],
     "specs": {
       "MODEL": "KF-1D",
       "Product Size": "250×350×250mm",
@@ -902,7 +908,7 @@
       "Temperature": "50~300°C"
     },
     "isHot": false,
-    "description": "250×350×250mm · 220V/50Hz · 1.0kW"
+    "description": "Single plate cream cone maker · 50-300°C adjustable · 1.0kW"
   },
   {
     "id": "other-kf-10a-d",
