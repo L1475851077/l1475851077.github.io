@@ -1142,9 +1142,15 @@
     "id": "other-kf-71a",
     "name": "Single Tank Gas Fryer KF-71A",
     "category": "fryer",
-    "subtitle": "680×315×570",
+    "subtitle": "Countertop LPG single tank fryer with stainless steel body and flat lids",
     "image": "/products/product_details/product_images/fryer/img_1798095405109.webp",
-    "features": [],
+    "features": [
+      "Stainless steel body and top with flat lids and handles for safe operation",
+      "18L single tank capacity with LPG gas source for efficient frying",
+      "Front-mounted gas control knobs and drain valve for easy operation and cleaning",
+      "Side heat dissipation slots ensure stable placement",
+      "Compact 680×315×570mm size suits counters and small kitchens"
+    ],
     "specs": {
       "MODEL": "KF-71A",
       "Product Size": "680×315×570",
@@ -1152,7 +1158,7 @@
       "Capacity": "18L"
     },
     "isHot": false,
-    "description": "680×315×570"
+    "description": "18L Single Tank Gas Fryer · Stainless Steel Body · LPG Powered"
   },
   {
     "id": "other-kf-1st",

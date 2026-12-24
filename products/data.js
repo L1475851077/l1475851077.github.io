@@ -696,7 +696,7 @@ var PRODUCTS = [
         "id": "other-kf-71a",
         "name": "Single Tank Gas Fryer KF-71A",
         "category": "fryer",
-        "description": "680×315×570",
+        "description": "18L Single Tank Gas Fryer · Stainless Steel Body · LPG Powered",
         "image": "/products/product_details/product_images/fryer/img_1798095405109.webp"
     },
     {
