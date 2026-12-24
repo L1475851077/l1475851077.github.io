@@ -682,7 +682,7 @@ var PRODUCTS = [
         "id": "other-kf-211",
         "name": "Double Layer Hamburger Machine KF-211",
         "category": "food-warmer",
-        "description": "390×430×280mm · 220V/50Hz · 0.8kW",
+        "description": "Double-Layer Press · 50-300°C Control · Stainless Steel Body",
         "image": "/products/product_details/product_images/food-warmer/img_1798095404103.webp"
     },
     {
