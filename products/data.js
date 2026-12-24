@@ -705,11 +705,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130734126.webp"
     },
     {
-        "id": "other-kf-1st",
+        "id": "pizza-oven-kf-1st",
         "name": "Single Deck Electric Pizza Oven KF-1ST",
-        "category": "oven",
+        "category": "pizza-oven",
         "description": "Single Deck Electric Oven · Stainless Steel Body · 2kW Power",
-        "image": "/products/product_details/product_images/oven/img_1798095405628.webp"
+        "image": "/products/product_images/img_1798130876422.webp"
     },
     {
         "id": "other-kf-2st",

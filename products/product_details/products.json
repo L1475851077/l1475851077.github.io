@@ -1161,17 +1161,16 @@
     "description": "18L Single Tank Gas Fryer · Stainless Steel Body · LPG Powered"
   },
   {
-    "id": "other-kf-1st",
+    "id": "pizza-oven-kf-1st",
     "name": "Single Deck Electric Pizza Oven KF-1ST",
-    "category": "oven",
+    "category": "pizza-oven",
     "subtitle": "Countertop single deck electric pizza oven for commercial kitchens",
-    "image": "/products/product_details/product_images/oven/img_1798095405628.webp",
+    "image": "/products/product_images/img_1798130876422.webp",
     "features": [
       "Stainless steel construction with tempered glass door and handle",
       "Single deck design with three control knobs for easy operation",
       "2kW power at 220V/50Hz delivers efficient baking performance",
-      "Compact 560×556×270mm body suits tight countertops",
-      "Side ventilation holes for effective heat dissipation"
+      "Compact 560×556×270mm body suits tight countertops"
     ],
     "specs": {
       "MODEL": "KF-1ST",
