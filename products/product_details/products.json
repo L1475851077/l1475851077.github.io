@@ -773,6 +773,7 @@
       "It is built for wholesalers serving restaurants, snack shops, and catering kitchens"
     ],
     "specs": {
+      "MODEL": "KF-8L",
       "PRODUCT SIZE": "270×420×370mm",
       "VOLTAGE": "110V/220V/50Hz/60Hz",
       "POWER": "3.25kW",
