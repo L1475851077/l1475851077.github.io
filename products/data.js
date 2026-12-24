@@ -539,7 +539,7 @@ var PRODUCTS = [
         "name": "L Single Tank Commercial Restaurant Electric Fryer KF-131V",
         "category": "electric-fryer",
         "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V",
-        "image": "/products/product_images/img_1797955013043.webp"
+        "image": "/products/product_images/img_1798089121926.webp"
     },
     {
         "id": "proofer-kf-sh-16c",
