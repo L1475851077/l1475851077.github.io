@@ -1164,9 +1164,15 @@
     "id": "other-kf-1st",
     "name": "Single Deck Electric Pizza Oven KF-1ST",
     "category": "oven",
-    "subtitle": "560×556×270mm · 220V/50Hz · 2kW",
+    "subtitle": "Countertop single deck electric pizza oven for commercial kitchens",
     "image": "/products/product_details/product_images/oven/img_1798095405628.webp",
-    "features": [],
+    "features": [
+      "Stainless steel construction with tempered glass door and handle",
+      "Single deck design with three control knobs for easy operation",
+      "2kW power at 220V/50Hz delivers efficient baking performance",
+      "Compact 560×556×270mm body suits tight countertops",
+      "Side ventilation holes for effective heat dissipation"
+    ],
     "specs": {
       "MODEL": "KF-1ST",
       "Product Size": "560×556×270mm",
@@ -1174,7 +1180,7 @@
       "Power": "2kW"
     },
     "isHot": false,
-    "description": "560×556×270mm · 220V/50Hz · 2kW"
+    "description": "Single Deck Electric Oven · Stainless Steel Body · 2kW Power"
   },
   {
     "id": "other-kf-2st",

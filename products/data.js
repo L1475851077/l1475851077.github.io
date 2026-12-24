@@ -703,7 +703,7 @@ var PRODUCTS = [
         "id": "other-kf-1st",
         "name": "Single Deck Electric Pizza Oven KF-1ST",
         "category": "oven",
-        "description": "560×556×270mm · 220V/50Hz · 2kW",
+        "description": "Single Deck Electric Oven · Stainless Steel Body · 2kW Power",
         "image": "/products/product_details/product_images/oven/img_1798095405628.webp"
     },
     {
