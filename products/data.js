@@ -665,11 +665,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798129997999.webp"
     },
     {
-        "id": "other-kf-6pb",
+        "id": "food-warmer-kf-6pb",
         "name": "Food Warming Display Cabinet KF-6PB",
         "category": "food-warmer",
         "description": "Dual-Tier Glass Display · 30-85°C Adjustable · Stainless Steel",
-        "image": "/products/product_details/product_images/food-warmer/img_1798095402926.webp"
+        "image": "/products/product_images/img_1798130054458.webp"
     },
     {
         "id": "other-kf-vf-v6",
