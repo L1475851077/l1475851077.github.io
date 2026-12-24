@@ -679,11 +679,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130242533.webp"
     },
     {
-        "id": "other-kf-211",
+        "id": "food-warmer-kf-211",
         "name": "Double Layer Hamburger Machine KF-211",
         "category": "food-warmer",
         "description": "Double-Layer Press · 50-300°C Control · Stainless Steel Body",
-        "image": "/products/product_details/product_images/food-warmer/img_1798095404103.webp"
+        "image": "/products/product_images/img_1798130310989.webp"
     },
     {
         "id": "other-kf-75a",
