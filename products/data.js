@@ -361,6 +361,10 @@ var CATEGORIES = [
         "id": "waste-bin-holder",
         "name": "Waste Bin & Holder",
         "parent": "stainless"
+    },
+    {
+        "id": "other",
+        "name": "Other Products"
     }
 ];
 
@@ -528,18 +532,200 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1797957218722.webp"
     },
     {
-        "id": "electric-fryer-KF-82-A",
-        "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
+        "id": "electric-fryer-kf-8l",
+        "name": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
         "category": "electric-fryer",
-        "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
-        "image": "/products/product_images/img_1797957182378.webp"
+        "description": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
+        "image": "/products/product_images/img_1798088632860.webp"
     },
     {
-        "id": "electric-fryer-KF-131V",
-        "name": "L Single Tank Commercial Restaurant Electric Fryer KF-131V",
+        "id": "electric-fryer-kf-8l-2",
+        "name": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
         "category": "electric-fryer",
-        "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V",
-        "image": "/products/product_images/img_1798089121926.webp"
+        "description": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
+        "image": "/products/product_images/img_1798089905240.webp"
+    },
+    {
+        "id": "griddle-kf-822",
+        "name": "1/2 Groove Electric Griddle KF-822",
+        "category": "griddle",
+        "description": "Dual-zone electric griddle · 50-300°C control · Stainless steel body",
+        "image": "/products/product_images/img_1798091593182.webp"
+    },
+    {
+        "id": "griddle-kf-722",
+        "name": "1/2 Groove Gas Griddle KF-722",
+        "category": "griddle",
+        "description": "Half flat, half ridged plate · Dual knob heat control · LPG powered",
+        "image": "/products/product_images/img_1798095223826.webp"
+    },
+    {
+        "id": "other-kf-811a",
+        "name": "Contact Grill (Double Size Groove) KF-811A",
+        "category": "griddle",
+        "description": "Contact Grill (Double Size Groove) KF-811A",
+        "image": "/products/product_images/img_1798095822337.webp"
+    },
+    {
+        "id": "other-kf-812a",
+        "name": "Contact Grill (Double Side Groove) KF-812A",
+        "category": "griddle",
+        "description": "430×370×240mm · 2.2kW · 220V/50Hz",
+        "image": "/products/product_details/product_images/griddle/img_1798095396021.webp"
+    },
+    {
+        "id": "other-kf-812b",
+        "name": "Contact Grill (Top Groove+ Bottom Flat) KF-812B",
+        "category": "griddle",
+        "description": "430×370×240mm · 1.8kW · 220V/50Hz",
+        "image": "/products/product_details/product_images/griddle/img_1798095396500.webp"
+    },
+    {
+        "id": "other-kf-813a",
+        "name": "Double Plates Grill (Double Size Groove) KF-813A",
+        "category": "griddle",
+        "description": "560×370×240mm · 1.8kW+1.8kW · 220V/50Hz",
+        "image": "/products/product_details/product_images/griddle/img_1798095396990.webp"
+    },
+    {
+        "id": "other-kf-810",
+        "name": "Flat Grill with Fryer KF-810",
+        "category": "fryer",
+        "description": "730×500×310mm · 4.4kW · 220V/50Hz",
+        "image": "/products/product_details/product_images/fryer/img_1798095397478.webp"
+    },
+    {
+        "id": "other-kf-1f",
+        "name": "Single Plate Heart Shap Waffle Maker KF-1F",
+        "category": "waffle-maker",
+        "description": "510×350×250mm · 220V/50Hz · 2kW",
+        "image": "/products/product_details/product_images/waffle-maker/img_1798095397958.webp"
+    },
+    {
+        "id": "other-kf-qq-11",
+        "name": "Single Plate Egg Waffle Maker KF-QQ-11",
+        "category": "waffle-maker",
+        "description": "220×360×280mm · 220V/50Hz · 1.4kW",
+        "image": "/products/product_details/product_images/waffle-maker/img_1798095398443.webp"
+    },
+    {
+        "id": "other-kf-1e",
+        "name": "Single Plate Waffle Maker KF-1E",
+        "category": "waffle-maker",
+        "description": "510×350×250mm · 220V/50Hz · 2kW",
+        "image": "/products/product_details/product_images/waffle-maker/img_1798095398948.webp"
+    },
+    {
+        "id": "other-kf-1d",
+        "name": "Single Plate Cream Cone Maker KF-1D",
+        "category": "other",
+        "description": "250×350×250mm · 220V/50Hz · 1.0kW",
+        "image": "/products/product_details/product_images/other/img_1798095399435.webp"
+    },
+    {
+        "id": "other-kf-10a-d",
+        "name": "4 Pieces Waffle Maker KF-10A-D",
+        "category": "waffle-maker",
+        "description": "300×430×240 mm · 220V/50Hz · 2kW",
+        "image": "/products/product_details/product_images/waffle-maker/img_1798095399946.webp"
+    },
+    {
+        "id": "other-kf-802",
+        "name": "Popcorn Machine KF-802",
+        "category": "snack-machine",
+        "description": "540×400×605mm · 220V/50Hz · 1.3kW",
+        "image": "/products/product_details/product_images/snack-machine/img_1798095400442.webp"
+    },
+    {
+        "id": "other-kf-eb11",
+        "name": "Popcorn Machine KF-EB11",
+        "category": "snack-machine",
+        "description": "900×420×740 mmmm · 220V/50Hz · 1.7kW",
+        "image": "/products/product_details/product_images/snack-machine/img_1798095400924.webp"
+    },
+    {
+        "id": "other-kf-2x2",
+        "name": "Food Warming Display Cabinet KF-2X2",
+        "category": "food-warmer",
+        "description": "700×640×740mm · 220V/50Hz · 0.8kW",
+        "image": "/products/product_details/product_images/food-warmer/img_1798095401429.webp"
+    },
+    {
+        "id": "other-kf-2x3",
+        "name": "Food Warming Display Cabinet KF-2X3",
+        "category": "food-warmer",
+        "description": "900×640×740mm(customized) · 220V/50Hz · 1.5kW",
+        "image": "/products/product_details/product_images/food-warmer/img_1798095401914.webp"
+    },
+    {
+        "id": "other-kf-2x4",
+        "name": "Food Warming Display Cabinet KF-2X4",
+        "category": "food-warmer",
+        "description": "1200×640×740mm · 220V/50Hz · 1.5kW",
+        "image": "/products/product_details/product_images/food-warmer/img_1798095402423.webp"
+    },
+    {
+        "id": "other-kf-6pb",
+        "name": "Food Warming Display Cabinet KF-6PB",
+        "category": "food-warmer",
+        "description": "1200×770×860mm · 220V/50Hz · 2.4kW",
+        "image": "/products/product_details/product_images/food-warmer/img_1798095402926.webp"
+    },
+    {
+        "id": "other-kf-vf-v6",
+        "name": "Counter Top Chips Warmer Station KF-VF-V6",
+        "category": "food-warmer",
+        "description": "600×700×670mm · 220V/50Hz · 0.8kW",
+        "image": "/products/product_details/product_images/food-warmer/img_1798095403435.webp"
+    },
+    {
+        "id": "other-kf-211",
+        "name": "Double Layer Hamburger Machine KF-211",
+        "category": "food-warmer",
+        "description": "390×430×280mm · 220V/50Hz · 0.8kW",
+        "image": "/products/product_details/product_images/food-warmer/img_1798095404103.webp"
+    },
+    {
+        "id": "other-kf-75a",
+        "name": "Marinated Machine KF-75A",
+        "category": "other",
+        "description": "700×450×1000mm · 220V/50Hz · 1.2kW",
+        "image": "/products/product_details/product_images/other/img_1798095404602.webp"
+    },
+    {
+        "id": "other-kf-71a",
+        "name": "Single Tank Gas Fryer KF-71A",
+        "category": "fryer",
+        "description": "680×315×570",
+        "image": "/products/product_details/product_images/fryer/img_1798095405109.webp"
+    },
+    {
+        "id": "other-kf-1st",
+        "name": "Single Deck Electric Pizza Oven KF-1ST",
+        "category": "oven",
+        "description": "560×556×270mm · 220V/50Hz · 2kW",
+        "image": "/products/product_details/product_images/oven/img_1798095405628.webp"
+    },
+    {
+        "id": "other-kf-2st",
+        "name": "Double Deck Electric Pizza Oven KF-2ST",
+        "category": "oven",
+        "description": "560×556×435mm · 220V/50Hz · 3kW",
+        "image": "/products/product_details/product_images/oven/img_1798095406106.webp"
+    },
+    {
+        "id": "other-kf-26a",
+        "name": "Single Tank Electrci Fryer with Mechanical Panel KF-26A",
+        "category": "fryer",
+        "description": "400×730×1070mm · 380V/50Hz/Three Phase · 17kW",
+        "image": "/products/product_details/product_images/fryer/img_1798095406599.webp"
+    },
+    {
+        "id": "other-kf-26c",
+        "name": "Single Tank Electrci Fryer with Computer Panel KF-26C",
+        "category": "fryer",
+        "description": "400×800×1070mm · 380V/50Hz/Three Phase · 17kW",
+        "image": "/products/product_details/product_images/fryer/img_1798095407102.webp"
     },
     {
         "id": "proofer-kf-sh-16c",
@@ -577,31 +763,24 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1797954157941.webp"
     },
     {
-        "id": "electric-fryer-kf-8l",
-        "name": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
+        "id": "electric-fryer-KF-82-A",
+        "name": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
         "category": "electric-fryer",
-        "description": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
-        "image": "/products/product_images/img_1798088632860.webp"
+        "description": "6L+6L Double Tank Commercial Restaurant Electric Fryer KF-82-A",
+        "image": "/products/product_images/img_1797957182378.webp"
     },
     {
-        "id": "electric-fryer-kf-8l-2",
-        "name": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
+        "id": "electric-fryer-KF-131V",
+        "name": "L Single Tank Commercial Restaurant Electric Fryer KF-131V",
         "category": "electric-fryer",
-        "description": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
-        "image": "/products/product_images/img_1798089905240.webp"
+        "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-131V",
+        "image": "/products/product_images/img_1798089121926.webp"
     },
     {
-        "id": "griddle-kf-822",
-        "name": "1/2 Groove Electric Griddle KF-822",
-        "category": "griddle",
-        "description": "Dual-zone electric griddle · 50-300°C control · Stainless steel body",
-        "image": "/products/product_images/img_1798091593182.webp"
-    },
-    {
-        "id": "griddle-kf-722",
-        "name": "1/2 Groove Gas Griddle KF-722",
-        "category": "griddle",
-        "description": "Half flat, half ridged plate · Dual knob heat control · LPG powered",
-        "image": "/products/product_images/img_1798095223826.webp"
+        "id": "fryer-kf-82a",
+        "name": "Countertop Electric Fryer KF-82A",
+        "category": "fryer",
+        "description": "550×420×300mm · 220V/50Hz · 2.5kW+2.5kW",
+        "image": "/products/product_details/product_images/fryer/img_1798095395046.webp"
     }
 ];
