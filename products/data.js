@@ -609,11 +609,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128537542.webp"
     },
     {
-        "id": "other-kf-1e",
+        "id": "waffle-maker-kf-1e",
         "name": "Single Plate Waffle Maker KF-1E",
         "category": "waffle-maker",
         "description": "Single round plate · Non-stick coating · 50-300°C control",
-        "image": "/products/product_details/product_images/waffle-maker/img_1798095398948.webp"
+        "image": "/products/product_images/img_1798128674528.webp"
     },
     {
         "id": "other-kf-1d",
