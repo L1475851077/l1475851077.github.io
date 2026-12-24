@@ -754,9 +754,15 @@
     "id": "other-kf-812b",
     "name": "Contact Grill (Top Groove+ Bottom Flat) KF-812B",
     "category": "griddle",
-    "subtitle": "430×370×240mm · 1.8kW · 220V/50Hz",
+    "subtitle": "Contact grill with grooved upper plate and flat lower plate for steaks and sandwiches",
     "image": "/products/product_details/product_images/griddle/img_1798095396500.webp",
-    "features": [],
+    "features": [
+      "Top grooved plate and flat bottom plate for contact grilling",
+      "Adjustable temperature from 50-300°C with front control knob",
+      "1.8kW power, 220V/50Hz, suitable for commercial kitchens",
+      "Stainless steel body with spring-loaded hinged top plate",
+      "Compact 430x370x240mm footprint for countertop use"
+    ],
     "specs": {
       "MODEL": "KF-812B",
       "Product Size": "430×370×240mm",
@@ -765,7 +771,7 @@
       "Temperature": "50-300°C"
     },
     "isHot": false,
-    "description": "430×370×240mm · 1.8kW · 220V/50Hz"
+    "description": "Grooved top + flat bottom · 50-300°C control · 1.8kW"
   },
   {
     "id": "other-kf-813a",

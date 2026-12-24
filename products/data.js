@@ -577,7 +577,7 @@ var PRODUCTS = [
         "id": "other-kf-812b",
         "name": "Contact Grill (Top Groove+ Bottom Flat) KF-812B",
         "category": "griddle",
-        "description": "430×370×240mm · 1.8kW · 220V/50Hz",
+        "description": "Grooved top + flat bottom · 50-300°C control · 1.8kW",
         "image": "/products/product_details/product_images/griddle/img_1798095396500.webp"
     },
     {
