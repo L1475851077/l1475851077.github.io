@@ -710,7 +710,7 @@ var PRODUCTS = [
         "id": "other-kf-2st",
         "name": "Double Deck Electric Pizza Oven KF-2ST",
         "category": "oven",
-        "description": "560×556×435mm · 220V/50Hz · 3kW",
+        "description": "Double Deck Oven · Independent Upper/Lower Control · 3kW",
         "image": "/products/product_details/product_images/oven/img_1798095406106.webp"
     },
     {
