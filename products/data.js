@@ -661,7 +661,7 @@ var PRODUCTS = [
         "id": "other-kf-2x4",
         "name": "Food Warming Display Cabinet KF-2X4",
         "category": "food-warmer",
-        "description": "1200×640×740mm · 220V/50Hz · 1.5kW",
+        "description": "Dual-Tier Heated Display · 30-85°C Control · Stainless Steel",
         "image": "/products/product_details/product_images/food-warmer/img_1798095402423.webp"
     },
     {

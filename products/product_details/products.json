@@ -1028,9 +1028,15 @@
     "id": "other-kf-2x4",
     "name": "Food Warming Display Cabinet KF-2X4",
     "category": "food-warmer",
-    "subtitle": "1200×640×740mm · 220V/50Hz · 1.5kW",
+    "subtitle": "Stainless steel food warming display cabinet with dual glass tiers for buffet service",
     "image": "/products/product_details/product_images/food-warmer/img_1798095402423.webp",
-    "features": [],
+    "features": [
+      "Stainless steel body with dual sloped tempered glass display windows",
+      "Two-tier shelf layout with perforated warming trays for even heat",
+      "Adjustable temperature control from 30 to 85°C via front panel knob",
+      "1.5kW power at 220V/50Hz; overall size 1200×640×740mm",
+      "Ideal for buffet, cafe and catering counter food holding"
+    ],
     "specs": {
       "MODEL": "KF-2×4",
       "Product Size": "1200×640×740mm",
@@ -1039,7 +1045,7 @@
       "Temperature": "30~85°C"
     },
     "isHot": false,
-    "description": "1200×640×740mm · 220V/50Hz · 1.5kW"
+    "description": "Dual-Tier Heated Display · 30-85°C Control · Stainless Steel"
   },
   {
     "id": "other-kf-6pb",
