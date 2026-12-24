@@ -365,6 +365,11 @@ var CATEGORIES = [
     {
         "id": "other",
         "name": "Other Products"
+    },
+    {
+        "id": "marinated-machine",
+        "name": "Marinated Machine",
+        "parent": "worktable"
     }
 ];
 
