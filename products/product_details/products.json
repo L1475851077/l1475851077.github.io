@@ -1051,9 +1051,15 @@
     "id": "other-kf-6pb",
     "name": "Food Warming Display Cabinet KF-6PB",
     "category": "food-warmer",
-    "subtitle": "1200×770×860mm · 220V/50Hz · 2.4kW",
+    "subtitle": "Food Warming Display Cabinet KF-6PB with dual glass tiers and adjustable temperature",
     "image": "/products/product_details/product_images/food-warmer/img_1798095402926.webp",
-    "features": [],
+    "features": [
+      "Stainless steel body with dual-tier sloped glass display windows",
+      "Adjustable temperature control from 30 to 85°C via right-side knob",
+      "Interior tray slots hold full-size food pans for buffet service",
+      "Individual control panels with power and heating indicator lights",
+      "2.4kW power at 220V/50Hz; overall size 1200×770×860mm"
+    ],
     "specs": {
       "MODEL": "KF-6PB",
       "Product Size": "1200×770×860mm",
@@ -1062,7 +1068,7 @@
       "Temperature": "30~85°C"
     },
     "isHot": false,
-    "description": "1200×770×860mm · 220V/50Hz · 2.4kW"
+    "description": "Dual-Tier Glass Display · 30-85°C Adjustable · Stainless Steel"
   },
   {
     "id": "other-kf-vf-v6",

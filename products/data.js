@@ -668,7 +668,7 @@ var PRODUCTS = [
         "id": "other-kf-6pb",
         "name": "Food Warming Display Cabinet KF-6PB",
         "category": "food-warmer",
-        "description": "1200×770×860mm · 220V/50Hz · 2.4kW",
+        "description": "Dual-Tier Glass Display · 30-85°C Adjustable · Stainless Steel",
         "image": "/products/product_details/product_images/food-warmer/img_1798095402926.webp"
     },
     {
