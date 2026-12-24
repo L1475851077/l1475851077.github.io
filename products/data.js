@@ -672,11 +672,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130054458.webp"
     },
     {
-        "id": "other-kf-vf-v6",
+        "id": "food-warmer-kf-vf-v6",
         "name": "Counter Top Chips Warmer Station KF-VF-V6",
         "category": "food-warmer",
         "description": "Counter Top Chips Warmer Station · Stainless Steel · Glass Guard",
-        "image": "/products/product_details/product_images/food-warmer/img_1798095403435.webp"
+        "image": "/products/product_images/img_1798130242533.webp"
     },
     {
         "id": "other-kf-211",
