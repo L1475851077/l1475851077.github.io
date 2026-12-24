@@ -654,7 +654,7 @@ var PRODUCTS = [
         "id": "other-kf-2x3",
         "name": "Food Warming Display Cabinet KF-2X3",
         "category": "food-warmer",
-        "description": "900×640×740mm(customized) · 220V/50Hz · 1.5kW",
+        "description": "Slanted glass display · 2-tier warming · 30-85°C control",
         "image": "/products/product_details/product_images/food-warmer/img_1798095401914.webp"
     },
     {
