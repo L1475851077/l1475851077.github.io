@@ -719,11 +719,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130939933.webp"
     },
     {
-        "id": "other-kf-26a",
+        "id": "electric-fryer-kf-26a",
         "name": "Single Tank Electrci Fryer with Mechanical Panel KF-26A",
-        "category": "fryer",
-        "description": "400×730×1070mm · 380V/50Hz/Three Phase · 17kW",
-        "image": "/products/product_details/product_images/fryer/img_1798095406599.webp"
+        "category": "electric-fryer",
+        "description": "Single Tank Electric Fryer · 24L Capacity · Mechanical Control",
+        "image": "/products/product_images/img_1798131105622.webp"
     },
     {
         "id": "other-kf-26c",

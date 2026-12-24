@@ -1203,13 +1203,17 @@
     "description": "Double Deck Oven · Independent Upper/Lower Control · 3kW"
   },
   {
-    "id": "other-kf-26a",
+    "id": "electric-fryer-kf-26a",
     "name": "Single Tank Electrci Fryer with Mechanical Panel KF-26A",
-    "category": "fryer",
-    "subtitle": "400×730×1070mm · 380V/50Hz/Three Phase · 17kW",
-    "image": "/products/product_details/product_images/fryer/img_1798095406599.webp",
+    "category": "electric-fryer",
+    "subtitle": "Stainless steel single tank fryer with two baskets and mechanical control panel",
+    "image": "/products/product_images/img_1798131105622.webp",
     "features": [
-      "Flat Heater"
+      "Durable stainless steel body construction",
+      "24L single tank with two frying baskets and blue handles",
+      "Mechanical control panel with temperature knob and indicator lights",
+      "17kW 380V three-phase power supply for efficient heating",
+      "Perforated stainless steel bottom plate for crumb drainage"
     ],
     "specs": {
       "MODEL": "KF-26A",
@@ -1219,7 +1223,7 @@
       "Capacity": "24L"
     },
     "isHot": false,
-    "description": "400×730×1070mm · 380V/50Hz/Three Phase · 17kW"
+    "description": "Single Tank Electric Fryer · 24L Capacity · Mechanical Control"
   },
   {
     "id": "other-kf-26c",
