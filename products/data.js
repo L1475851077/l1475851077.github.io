@@ -726,10 +726,10 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798131105622.webp"
     },
     {
-        "id": "other-kf-26c",
+        "id": "electric-fryer-kf-26c",
         "name": "Single Tank Electrci Fryer with Computer Panel KF-26C",
-        "category": "fryer",
-        "description": "400×800×1070mm · 380V/50Hz/Three Phase · 17kW",
+        "category": "electric-fryer",
+        "description": "Single tank electric fryer · 24L capacity · Computer control panel",
         "image": "/products/product_details/product_images/fryer/img_1798095407102.webp"
     },
     {

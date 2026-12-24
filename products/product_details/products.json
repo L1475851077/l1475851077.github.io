@@ -1226,13 +1226,16 @@
     "description": "Single Tank Electric Fryer · 24L Capacity · Mechanical Control"
   },
   {
-    "id": "other-kf-26c",
+    "id": "electric-fryer-kf-26c",
     "name": "Single Tank Electrci Fryer with Computer Panel KF-26C",
-    "category": "fryer",
-    "subtitle": "400×800×1070mm · 380V/50Hz/Three Phase · 17kW",
-    "image": "/products/product_details/product_images/fryer/img_1798095407102.webp",
+    "category": "electric-fryer",
+    "subtitle": "Stainless steel single tank fryer with computer panel and storage cabinet",
+    "image": "/products/product_details/product_images/electric-fryer/img_1798131190731.webp",
     "features": [
-      "Flat Heater"
+      "Stainless steel body and tank for durable commercial kitchen use",
+      "24L oil capacity with 17kW power for efficient frying",
+      "Computer control panel with temperature control for precise heating",
+      "380V/50Hz three phase power supply"
     ],
     "specs": {
       "MODEL": "KF-26C",
@@ -1242,7 +1245,7 @@
       "Capacity": "24L"
     },
     "isHot": false,
-    "description": "400×800×1070mm · 380V/50Hz/Three Phase · 17kW"
+    "description": "Single tank electric fryer · 24L capacity · Computer control panel"
   },
   {
     "id": "proofer-kf-sh-16c",
