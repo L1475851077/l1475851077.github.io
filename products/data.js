@@ -651,11 +651,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798129291991.webp"
     },
     {
-        "id": "other-kf-2x3",
+        "id": "food-warmer-kf-2x3",
         "name": "Food Warming Display Cabinet KF-2X3",
         "category": "food-warmer",
         "description": "Slanted glass display · 2-tier warming · 30-85°C control",
-        "image": "/products/product_details/product_images/food-warmer/img_1798095401914.webp"
+        "image": "/products/product_images/img_1798129619568.webp"
     },
     {
         "id": "other-kf-2x4",
