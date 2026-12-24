@@ -638,9 +638,9 @@ var PRODUCTS = [
     },
     {
         "id": "other-kf-eb11",
-        "name": "Popcorn Machine KF-EB11",
+        "name": "Popcorn Machine with warmer KF-EB11",
         "category": "snack-machine",
-        "description": "900×420×740 mmmm · 220V/50Hz · 1.7kW",
+        "description": "Popcorn Machine with Warmer · Stainless Kettle · 1.7kW",
         "image": "/products/product_details/product_images/snack-machine/img_1798095400924.webp"
     },
     {

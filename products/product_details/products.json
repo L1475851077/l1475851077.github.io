@@ -958,11 +958,17 @@
   },
   {
     "id": "other-kf-eb11",
-    "name": "Popcorn Machine KF-EB11",
+    "name": "Popcorn Machine with warmer KF-EB11",
     "category": "snack-machine",
-    "subtitle": "900×420×740 mmmm · 220V/50Hz · 1.7kW",
+    "subtitle": "Popcorn machine with built-in warmer and glass display",
     "image": "/products/product_details/product_images/snack-machine/img_1798095400924.webp",
-    "features": [],
+    "features": [
+      "Built-in warmer with multi-tier rack keeps popcorn warm and crisp",
+      "Stainless steel kettle with stirring arm ensures even heating and uniform popping",
+      "Clear glass cover and red canopy deliver an eye-catching display",
+      "1.7kW power, 220V/50Hz, compact 900×420×740mm cart size",
+      "Ideal for cinemas, snack bars, markets and event catering"
+    ],
     "specs": {
       "MODEL": "KF-EB11",
       "Product Size": "900×420×740 mmmm",
@@ -970,7 +976,7 @@
       "Power": "1.7kW"
     },
     "isHot": false,
-    "description": "900×420×740 mmmm · 220V/50Hz · 1.7kW"
+    "description": "Popcorn Machine with Warmer · Stainless Kettle · 1.7kW"
   },
   {
     "id": "other-kf-2x2",
