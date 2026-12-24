@@ -822,9 +822,15 @@
     "id": "other-kf-1f",
     "name": "Single Plate Heart Shap Waffle Maker KF-1F",
     "category": "waffle-maker",
-    "subtitle": "510×350×250mm · 220V/50Hz · 2kW",
+    "subtitle": "Flip-style single plate waffle maker with stainless steel body and dual knob control",
     "image": "/products/product_details/product_images/waffle-maker/img_1798095397958.webp",
-    "features": [],
+    "features": [
+      "Stainless steel body with flip-up top plate and spring handle",
+      "Single round baking plate with grid pattern for even heating",
+      "Adjustable temperature 50-300°C with dual knob control panel",
+      "2kW power, 220V/50Hz, compact size 510x350x250mm",
+      "Power switch with indicator light for easy operation"
+    ],
     "specs": {
       "Model": "KF-1F",
       "Product Size": "510×350×250mm",
@@ -833,7 +839,7 @@
       "Temperature": "50~300°C"
     },
     "isHot": false,
-    "description": "510×350×250mm · 220V/50Hz · 2kW"
+    "description": "Single plate waffle maker · 50-300°C control · 2kW power"
   },
   {
     "id": "other-kf-qq-11",
