@@ -588,11 +588,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798127093284.webp"
     },
     {
-        "id": "other-kf-810",
+        "id": "griddle-kf-810",
         "name": "Flat Grill with Fryer KF-810",
-        "category": "fryer",
+        "category": "griddle",
         "description": "Flat grill and fryer combo · 50-300°C control · Stainless steel",
-        "image": "/products/product_details/product_images/fryer/img_1798095397478.webp"
+        "image": "/products/product_images/img_1798128406509.webp"
     },
     {
         "id": "other-kf-1f",

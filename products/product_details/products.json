@@ -797,11 +797,11 @@
     "description": "Dual ridged grill plates · Flat griddle zone · 50-300°C control"
   },
   {
-    "id": "other-kf-810",
+    "id": "griddle-kf-810",
     "name": "Flat Grill with Fryer KF-810",
-    "category": "fryer",
+    "category": "griddle",
     "subtitle": "Countertop flat grill with fryer basket for versatile commercial cooking",
-    "image": "/products/product_details/product_images/fryer/img_1798095397478.webp",
+    "image": "/products/product_images/img_1798128406509.webp",
     "features": [
       "Stainless steel body and plate for durable, easy-clean use",
       "Integrated flat grill plate and fryer basket with lifting handle",
