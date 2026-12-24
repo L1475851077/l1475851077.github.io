@@ -705,20 +705,27 @@
     "description": "Half flat, half ridged plate · Dual knob heat control · LPG powered"
   },
   {
-    "id": "other-kf-811a",
+    "id": "hamburger-machine-kf-811a",
     "name": "Contact Grill (Double Size Groove) KF-811A",
-    "category": "griddle",
-    "subtitle": "Contact Grill (Double Size Groove) KF-811A",
-    "image": "/products/product_images/img_1798095822337.webp",
-    "features": [],
+    "category": "hamburger-machine",
+    "subtitle": "Countertop contact grill with hinged upper plate and front temperature control knob.",
+    "image": "/products/product_details/product_images/hamburger-machine/img_1798099205705.webp",
+    "features": [
+      "Ribbed upper plate with double size groove; flat lower plate for even contact grilling.",
+      "Temperature control knob adjusts 50-300°C; power and heating indicator lights.",
+      "1.8kW power at 220V/50Hz for fast heating in busy kitchens.",
+      "Compact body 370×300×240mm saves counter space; stainless steel housing.",
+      "Hinged upper plate with handle for easy opening, loading and cleaning."
+    ],
     "specs": {
+      "MODEL": "KF-811A",
       "Product Size": "370×300×240mm",
       "Power": "1.8kW",
       "Voltage": "220V/50Hz",
       "Temperature": "50-300°C"
     },
     "isHot": false,
-    "description": "Contact Grill (Double Size Groove) KF-811A"
+    "description": "50-300°C temp control · Double groove plates · 1.8kW power"
   },
   {
     "id": "other-kf-812a",

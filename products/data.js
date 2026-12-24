@@ -560,10 +560,10 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798095223826.webp"
     },
     {
-        "id": "other-kf-811a",
+        "id": "hamburger-machine-kf-811a",
         "name": "Contact Grill (Double Size Groove) KF-811A",
-        "category": "griddle",
-        "description": "Contact Grill (Double Size Groove) KF-811A",
+        "category": "hamburger-machine",
+        "description": "50-300°C temp control · Double groove plates · 1.8kW power",
         "image": "/products/product_images/img_1798095822337.webp"
     },
     {
