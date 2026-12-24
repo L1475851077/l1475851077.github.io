@@ -589,5 +589,19 @@ var PRODUCTS = [
         "category": "electric-fryer",
         "description": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2",
         "image": "/products/product_images/img_1798089905240.webp"
+    },
+    {
+        "id": "griddle-kf-822",
+        "name": "1/2 Groove Electric Griddle KF-822",
+        "category": "griddle",
+        "description": "Dual-zone electric griddle · 50-300°C control · Stainless steel body",
+        "image": "/products/product_images/img_1798091593182.webp"
+    },
+    {
+        "id": "griddle-kf-722",
+        "name": "1/2 Groove Gas Griddle KF-722",
+        "category": "griddle",
+        "description": "Half flat, half ridged plate · Dual knob heat control · LPG powered",
+        "image": "/products/product_images/img_1798095223826.webp"
     }
 ];

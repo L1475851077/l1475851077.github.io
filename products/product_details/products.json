@@ -804,5 +804,50 @@
     },
     "isHot": false,
     "description": "8L+8L Double Tank Commercial Restaurant Electric Fryer KF-8L-2"
+  },
+  {
+    "id": "griddle-kf-822",
+    "name": "1/2 Groove Electric Griddle KF-822",
+    "category": "griddle",
+    "subtitle": "Countertop 1/2 groove griddle with flat and ridged plates for versatile cooking",
+    "image": "/products/product_images/img_1798091593182.webp",
+    "features": [
+      "iron counter top body",
+      "Dual control knobs with power and indicator lights for two heating zones",
+      "Flat griddle plate plus ridged groove section for grilling and searing",
+      "Temperature range 50-300°C with 4.4kW power for fast, even heating",
+      "Compact 730x460x210mm size with front grease drawer for easy cleaning"
+    ],
+    "specs": {
+      "MODEL": "KF-822",
+      "PRODUCT SIZE": "730×460×210mm",
+      "VOLTAGE": "110V/220V/50Hz/60Hz",
+      "POWER": "4.4kW",
+      "TEMPERATURE": "50-300℃"
+    },
+    "isHot": false,
+    "description": "Dual-zone electric griddle · 50-300°C control · Stainless steel body"
+  },
+  {
+    "id": "griddle-kf-722",
+    "name": "1/2 Groove Gas Griddle KF-722",
+    "category": "griddle",
+    "subtitle": "Stainless steel 1/2 groove gas griddle with flat and ridged zones for versatile cooking",
+    "image": "/products/product_images/img_1798095223826.webp",
+    "features": [
+      "iron counter top body",
+      "Half flat, half ridged plate sears and grills simultaneously",
+      "Two red control knobs adjust heat for each cooking zone independently",
+      "LPG gas operation at 2800Pa; compact 730×530×340mm size",
+      "Front grease drawer and side handles for easy cleaning and carrying"
+    ],
+    "specs": {
+      "MODEL": "KF-722",
+      "PRODUCT SIZE": "730×530×340mm",
+      "Gas source": "LPG",
+      "Pressure": "2800Pa"
+    },
+    "isHot": false,
+    "description": "Half flat, half ridged plate · Dual knob heat control · LPG powered"
   }
 ]
