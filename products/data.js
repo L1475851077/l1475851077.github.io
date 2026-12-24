@@ -591,7 +591,7 @@ var PRODUCTS = [
         "id": "other-kf-810",
         "name": "Flat Grill with Fryer KF-810",
         "category": "fryer",
-        "description": "730×500×310mm · 4.4kW · 220V/50Hz",
+        "description": "Flat grill and fryer combo · 50-300°C control · Stainless steel",
         "image": "/products/product_details/product_images/fryer/img_1798095397478.webp"
     },
     {

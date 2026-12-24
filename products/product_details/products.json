@@ -800,9 +800,14 @@
     "id": "other-kf-810",
     "name": "Flat Grill with Fryer KF-810",
     "category": "fryer",
-    "subtitle": "730×500×310mm · 4.4kW · 220V/50Hz",
+    "subtitle": "Countertop flat grill with fryer basket for versatile commercial cooking",
     "image": "/products/product_details/product_images/fryer/img_1798095397478.webp",
-    "features": [],
+    "features": [
+      "Stainless steel body and plate for durable, easy-clean use",
+      "Integrated flat grill plate and fryer basket with lifting handle",
+      "Adjustable temperature from 50-300°C with power and indicator lights",
+      "4.4kW power, 220V/50Hz, compact 730×500×310mm countertop size"
+    ],
     "specs": {
       "MODEL": "KF-810",
       "Product Size": "730×500×310mm",
@@ -811,7 +816,7 @@
       "Temperature": "50-300°C"
     },
     "isHot": false,
-    "description": "730×500×310mm · 4.4kW · 220V/50Hz"
+    "description": "Flat grill and fryer combo · 50-300°C control · Stainless steel"
   },
   {
     "id": "other-kf-1f",
