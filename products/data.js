@@ -644,11 +644,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798129138723.webp"
     },
     {
-        "id": "other-kf-2x2",
+        "id": "food-warmer-kf-2x2",
         "name": "Food Warming Display Cabinet KF-2X2",
         "category": "food-warmer",
         "description": "Two-tier glass display · 30-85°C warming · stainless steel body",
-        "image": "/products/product_details/product_images/food-warmer/img_1798095401429.webp"
+        "image": "/products/product_images/img_1798129291991.webp"
     },
     {
         "id": "other-kf-2x3",
