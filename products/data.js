@@ -623,8 +623,8 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128741134.webp"
     },
     {
-        "id": "waffle-maker-kf-10a-d",
-        "name": "4 Pieces Waffle Maker KF-10A-D",
+        "id": "waffle-maker-KF-4H",
+        "name": "4 Pieces Waffle Maker KF-4H",
         "category": "waffle-maker",
         "description": "4-Square Waffle Maker · 50-300°C Adjustable · 2kW Stainless Body",
         "image": "/products/product_images/img_1798128852244.webp"
