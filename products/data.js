@@ -658,11 +658,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798129619568.webp"
     },
     {
-        "id": "other-kf-2x4",
+        "id": "food-warmer-kf-2x4",
         "name": "Food Warming Display Cabinet KF-2X4",
         "category": "food-warmer",
         "description": "Dual-Tier Heated Display · 30-85°C Control · Stainless Steel",
-        "image": "/products/product_details/product_images/food-warmer/img_1798095402423.webp"
+        "image": "/products/product_images/img_1798129997999.webp"
     },
     {
         "id": "other-kf-6pb",
