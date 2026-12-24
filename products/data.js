@@ -712,11 +712,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130876422.webp"
     },
     {
-        "id": "other-kf-2st",
+        "id": "pizza-oven-kf-2st",
         "name": "Double Deck Electric Pizza Oven KF-2ST",
-        "category": "oven",
+        "category": "pizza-oven",
         "description": "Double Deck Oven · Independent Upper/Lower Control · 3kW",
-        "image": "/products/product_details/product_images/oven/img_1798095406106.webp"
+        "image": "/products/product_images/img_1798130939933.webp"
     },
     {
         "id": "other-kf-26a",

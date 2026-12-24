@@ -1182,16 +1182,15 @@
     "description": "Single Deck Electric Oven · Stainless Steel Body · 2kW Power"
   },
   {
-    "id": "other-kf-2st",
+    "id": "pizza-oven-kf-2st",
     "name": "Double Deck Electric Pizza Oven KF-2ST",
-    "category": "oven",
+    "category": "pizza-oven",
     "subtitle": "Countertop double deck electric pizza oven with independent upper and lower heat control",
-    "image": "/products/product_details/product_images/oven/img_1798095406106.webp",
+    "image": "/products/product_images/img_1798130939933.webp",
     "features": [
       "Stainless steel body with viewing windows on both deck doors",
       "Two independent knobs control upper and lower deck temperatures separately",
       "Compact 560×556×435mm size, 220V/50Hz, 3kW power",
-      "Side ventilation holes and high-temperature warning labels",
       "Ideal for small bakeries"
     ],
     "specs": {
