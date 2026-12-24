@@ -554,7 +554,7 @@
     "name": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
     "category": "electric-fryer",
     "subtitle": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
-    "image": "/products/product_images/img_1797955013043.webp",
+    "image": "/products/product_images/img_1798088890739.webp",
     "features": [
       "This Single-tank commercial unit helps you fry faster while keeping flavors separate.",
       "You get stable temperature control and efficient batch flow.",
@@ -760,5 +760,26 @@
     },
     "isHot": false,
     "description": "Commercial 6 Trays Proofer SH-6D-B"
+  },
+  {
+    "id": "electric-fryer-kf-8l",
+    "name": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
+    "category": "electric-fryer",
+    "subtitle": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
+    "image": "/products/product_images/img_1798088632860.webp",
+    "features": [
+      "This Single-tank commercial unit helps you fry faster while keeping flavors separate.",
+      "You get stable temperature control and efficient batch flow.",
+      "It is built for wholesalers serving restaurants, snack shops, and catering kitchens"
+    ],
+    "specs": {
+      "PRODUCT SIZE": "270×420×370mm",
+      "VOLTAGE": "110V/220V/50Hz/60Hz",
+      "POWER": "3.25kW",
+      "CAPACITY": "8L",
+      "TEMPERATURE": "50-200℃"
+    },
+    "isHot": false,
+    "description": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L"
   }
 ]

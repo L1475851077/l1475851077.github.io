@@ -511,7 +511,7 @@ var PRODUCTS = [
         "name": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
         "category": "electric-fryer",
         "description": "6L Single Tank Commercial Restaurant Electric Fryer KF-81",
-        "image": "/products/product_images/img_1797955013043.webp"
+        "image": "/products/product_images/img_1798088890739.webp"
     },
     {
         "id": "electric-fryer-kf-82",
@@ -575,5 +575,12 @@ var PRODUCTS = [
         "category": "proofer",
         "description": "Commercial 6 Trays Proofer SH-6D-B",
         "image": "/products/product_images/img_1797954157941.webp"
+    },
+    {
+        "id": "electric-fryer-kf-8l",
+        "name": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
+        "category": "electric-fryer",
+        "description": "8L Single Tank Commercial Restaurant Electric Fryer KF-8L",
+        "image": "/products/product_images/img_1798088632860.webp"
     }
 ];
