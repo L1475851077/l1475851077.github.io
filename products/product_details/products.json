@@ -731,9 +731,15 @@
     "id": "other-kf-812a",
     "name": "Contact Grill (Double Side Groove) KF-812A",
     "category": "griddle",
-    "subtitle": "430×370×240mm · 2.2kW · 220V/50Hz",
+    "subtitle": "Tabletop double-side contact grill with grooved plates for steaks and sandwiches",
     "image": "/products/product_details/product_images/griddle/img_1798095396021.webp",
-    "features": [],
+    "features": [
+      "Double-sided grooved cooking plates for even contact grilling",
+      "Adjustable temperature from 50-300°C with front control knob",
+      "2.2kW power at 220V/50Hz for fast, efficient heating",
+      "Stainless steel body with hinged top plate and carry handle",
+      "Compact tabletop design, 430×370×240mm footprint"
+    ],
     "specs": {
       "MODEL": "KF-812A",
       "Product Size": "430×370×240mm",
@@ -742,7 +748,7 @@
       "Temperature": "50-300°C"
     },
     "isHot": false,
-    "description": "430×370×240mm · 2.2kW · 220V/50Hz"
+    "description": "Double-side groove plates · 50-300°C adjustable · 2.2kW"
   },
   {
     "id": "other-kf-812b",
