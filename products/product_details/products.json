@@ -1139,11 +1139,11 @@
     "description": "40L drum marinator · Digital control panel · Stainless steel body"
   },
   {
-    "id": "other-kf-71a",
+    "id": "gas-fryer-kf-71a",
     "name": "Single Tank Gas Fryer KF-71A",
-    "category": "fryer",
+    "category": "gas-fryer",
     "subtitle": "Countertop LPG single tank fryer with stainless steel body and flat lids",
-    "image": "/products/product_details/product_images/fryer/img_1798095405109.webp",
+    "image": "/products/product_images/img_1798130734126.webp",
     "features": [
       "Stainless steel body and top with flat lids and handles for safe operation",
       "18L single tank capacity with LPG gas source for efficient frying",

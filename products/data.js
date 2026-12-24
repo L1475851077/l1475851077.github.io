@@ -698,11 +698,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130483126.webp"
     },
     {
-        "id": "other-kf-71a",
+        "id": "gas-fryer-kf-71a",
         "name": "Single Tank Gas Fryer KF-71A",
-        "category": "fryer",
+        "category": "gas-fryer",
         "description": "18L Single Tank Gas Fryer · Stainless Steel Body · LPG Powered",
-        "image": "/products/product_details/product_images/fryer/img_1798095405109.webp"
+        "image": "/products/product_images/img_1798130734126.webp"
     },
     {
         "id": "other-kf-1st",
