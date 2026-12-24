@@ -1074,9 +1074,15 @@
     "id": "other-kf-vf-v6",
     "name": "Counter Top Chips Warmer Station KF-VF-V6",
     "category": "food-warmer",
-    "subtitle": "600×700×670mm · 220V/50Hz · 0.8kW",
+    "subtitle": "Counter top food warmer station that keeps chips and snacks hot and ready to serve",
     "image": "/products/product_details/product_images/food-warmer/img_1798095403435.webp",
-    "features": [],
+    "features": [
+      "Stainless steel counter top body",
+      "Slanted glass guard protects food while keeping it clearly visible",
+      "Multiple V-shaped slots hold chip boxes or containers upright",
+      "Top-mounted switch for simple on/off control",
+      "220V/50Hz, 0.8kW power; product size 600x700x670mm"
+    ],
     "specs": {
       "MODEL": "KF-VF-V6",
       "Product Size": "600×700×670mm",
@@ -1084,7 +1090,7 @@
       "Power": "0.8kW"
     },
     "isHot": false,
-    "description": "600×700×670mm · 220V/50Hz · 0.8kW"
+    "description": "Counter Top Chips Warmer Station · Stainless Steel · Glass Guard"
   },
   {
     "id": "other-kf-211",

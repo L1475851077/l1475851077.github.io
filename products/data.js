@@ -675,7 +675,7 @@ var PRODUCTS = [
         "id": "other-kf-vf-v6",
         "name": "Counter Top Chips Warmer Station KF-VF-V6",
         "category": "food-warmer",
-        "description": "600×700×670mm · 220V/50Hz · 0.8kW",
+        "description": "Counter Top Chips Warmer Station · Stainless Steel · Glass Guard",
         "image": "/products/product_details/product_images/food-warmer/img_1798095403435.webp"
     },
     {
