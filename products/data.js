@@ -616,11 +616,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798128674528.webp"
     },
     {
-        "id": "other-kf-1d",
+        "id": "waffle-maker-kf-1d",
         "name": "Single Plate Cream Cone Maker KF-1D",
-        "category": "other",
+        "category": "waffle-maker",
         "description": "Single plate cream cone maker · 50-300°C adjustable · 1.0kW",
-        "image": "/products/product_details/product_images/other/img_1798095399435.webp"
+        "image": "/products/product_images/img_1798128741134.webp"
     },
     {
         "id": "other-kf-10a-d",
