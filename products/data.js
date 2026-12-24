@@ -584,8 +584,8 @@ var PRODUCTS = [
         "id": "other-kf-813a",
         "name": "Double Plates Grill (Double Size Groove) KF-813A",
         "category": "griddle",
-        "description": "560×370×240mm · 1.8kW+1.8kW · 220V/50Hz",
-        "image": "/products/product_details/product_images/griddle/img_1798095396990.webp"
+        "description": "Dual ridged grill plates · Flat griddle zone · 50-300°C control",
+        "image": "/products/product_images/img_1798127093284.webp"
     },
     {
         "id": "other-kf-810",

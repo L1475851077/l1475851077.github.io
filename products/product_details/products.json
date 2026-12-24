@@ -777,9 +777,15 @@
     "id": "other-kf-813a",
     "name": "Double Plates Grill (Double Size Groove) KF-813A",
     "category": "griddle",
-    "subtitle": "560×370×240mm · 1.8kW+1.8kW · 220V/50Hz",
-    "image": "/products/product_details/product_images/griddle/img_1798095396990.webp",
-    "features": [],
+    "subtitle": "Double plates grill with independent thermostats for contact grilling and searing",
+    "image": "/products/product_images/img_1798127093284.webp",
+    "features": [
+      "Double ridged upper grill plates with sturdy handles for easy flipping",
+      "Flat lower griddle plate for pancakes, eggs and delicate foods",
+      "Independent thermostats control each zone from 50-300°C",
+      "1.8kW+1.8kW power, 220V/50Hz, stainless steel body 560×370×240mm",
+      "Ideal for burgers, steaks and sandwiches in commercial kitchens"
+    ],
     "specs": {
       "MODEL": "KF-813A",
       "Product Size": "560×370×240mm",
@@ -788,7 +794,7 @@
       "Temperature": "50-300°C"
     },
     "isHot": false,
-    "description": "560×370×240mm · 1.8kW+1.8kW · 220V/50Hz"
+    "description": "Dual ridged grill plates · Flat griddle zone · 50-300°C control"
   },
   {
     "id": "other-kf-810",
