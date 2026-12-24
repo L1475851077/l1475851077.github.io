@@ -868,9 +868,15 @@
     "id": "other-kf-1e",
     "name": "Single Plate Waffle Maker KF-1E",
     "category": "waffle-maker",
-    "subtitle": "510×350×250mm · 220V/50Hz · 2kW",
+    "subtitle": "Single plate waffle maker with round grid iron and adjustable temperature control",
     "image": "/products/product_details/product_images/waffle-maker/img_1798095398948.webp",
-    "features": [],
+    "features": [
+      "Round grid baking plates with non-stick coating, clamshell top and bottom design",
+      "Adjustable temperature control from 50 to 300°C via front knob",
+      "2kW power at 220V/50Hz for fast and even heating",
+      "Stainless steel body with top handle for easy opening and closing",
+      "Compact 510x350x250mm size, ideal for commercial kitchens and bakeries"
+    ],
     "specs": {
       "MODEL": "KF-1E",
       "Product Size": "510×350×250mm",
@@ -879,7 +885,7 @@
       "Temperature": "50~300°C"
     },
     "isHot": false,
-    "description": "510×350×250mm · 220V/50Hz · 2kW"
+    "description": "Single round plate · Non-stick coating · 50-300°C control"
   },
   {
     "id": "other-kf-1d",

@@ -612,7 +612,7 @@ var PRODUCTS = [
         "id": "other-kf-1e",
         "name": "Single Plate Waffle Maker KF-1E",
         "category": "waffle-maker",
-        "description": "510×350×250mm · 220V/50Hz · 2kW",
+        "description": "Single round plate · Non-stick coating · 50-300°C control",
         "image": "/products/product_details/product_images/waffle-maker/img_1798095398948.webp"
     },
     {
