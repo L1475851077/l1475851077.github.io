@@ -1116,11 +1116,11 @@
     "description": "Double-Layer Press · 50-300°C Control · Stainless Steel Body"
   },
   {
-    "id": "other-kf-75a",
+    "id": "marinated-machine-kf-75a",
     "name": "Marinated Machine KF-75A",
-    "category": "other",
+    "category": "marinated-machine",
     "subtitle": "KF-75A marinating machine with 40L capacity for up to 25kg of meat",
-    "image": "/products/product_details/product_images/other/img_1798095404602.webp",
+    "image": "/products/product_images/img_1798130483126.webp",
     "features": [
       "40L rotating drum holds up to 25kg of meat for even marination",
       "Stainless steel drum and tube bracket for durability and hygiene",

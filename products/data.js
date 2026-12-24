@@ -691,11 +691,11 @@ var PRODUCTS = [
         "image": "/products/product_images/img_1798130310989.webp"
     },
     {
-        "id": "other-kf-75a",
+        "id": "marinated-machine-kf-75a",
         "name": "Marinated Machine KF-75A",
-        "category": "other",
+        "category": "marinated-machine",
         "description": "40L drum marinator · Digital control panel · Stainless steel body",
-        "image": "/products/product_details/product_images/other/img_1798095404602.webp"
+        "image": "/products/product_images/img_1798130483126.webp"
     },
     {
         "id": "other-kf-71a",
